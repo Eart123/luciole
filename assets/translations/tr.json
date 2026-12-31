@@ -1,0 +1,3296 @@
+{
+  "about": {
+    "dialog": {
+      "title": "Luciole hakkında"
+    },
+    "info": {
+      "build": "{type} derlemesi · {compiler}",
+      "build-revision": "{type} derlemesi · {revision} · {compiler}",
+      "tagline": "Akıcı çalışan, yerel bir Wayland dosya yöneticisi",
+      "version": "Sürüm {version}"
+    },
+    "link": {
+      "open-failed": "Bağlantı açılamadı: {error}",
+      "report-issue": "Sorun Bildir",
+      "source-code": "Kaynak Kodu",
+      "website": "Web sitesi"
+    }
+  },
+  "actions": {
+    "app": {
+      "about": "Luciole hakkında",
+      "chooser-mode": "Dosyaları seçerken kullanılamaz.",
+      "disk-usage": "Disk Kullanımı",
+      "disk-usage-remote": "Disk Kullanımı yerel bir klasör gerektirir.",
+      "file-operations": "Dosya İşlemleri",
+      "keyboard-shortcuts": "Klavye Kısayolları",
+      "settings": "Ayarlar…"
+    },
+    "archive": {
+      "browse": "Arşive Göz At",
+      "compress": "Sıkıştır…",
+      "extract-here": "Buraya Çıkar",
+      "extract-to": "Şuraya Çıkar…",
+      "needs-one": "Göz atmak için bir arşiv seçin.",
+      "needs-readable": "Okunabilir yerel arşivleri seçin.",
+      "not-readable": "Arşivler okunabilir yerel öğeler gerektirir.",
+      "special-files": "Özel dosyalar sıkıştırılamaz."
+    },
+    "clipboard": {
+      "copy": "Kopyala",
+      "copy-folder-path": "Klasör Yolunu Kopyala",
+      "copy-folder-uri": "Klasör URI'sini Kopyala",
+      "copy-path": "Yolu Kopyala",
+      "copy-uri": "URI'yi kopyala",
+      "cut": "Kes",
+      "empty": "Panoda yapıştırılacak dosya veya resim yok.",
+      "image-not-local": "Resimler yalnızca bu bilgisayardaki klasörlere yapıştırılabilir.",
+      "paste": "Yapıştır",
+      "unavailable": "Uygulama panosu kullanılamıyor."
+    },
+    "create": {
+      "document": "Yeni Belge",
+      "empty-file": "Boş Dosya…",
+      "folder": "Yeni Klasör…",
+      "link": "Bağlantı Oluştur…"
+    },
+    "folder": {
+      "access-not-permitted": "Bu klasöre erişime izin verilmiyor.",
+      "already-normal": "Bu klasör zaten normal erişimle açık.",
+      "needs-local-idle": "Yerel bir klasör açın ve dosya işlemlerinin bitmesini bekleyin.",
+      "needs-native": "Önce kullanılabilir bir yerel klasörü açın.",
+      "needs-open": "Önce bir klasör açın.",
+      "needs-phone-storage": "Önce telefonda bir depolama alanı açın.",
+      "needs-supported": "Önce kullanılabilir bir yerel, cihaz veya desteklenen uzak klasörü açın.",
+      "normal-access": "Normal Erişime Dön",
+      "open-admin": "Yönetici olarak aç",
+      "open-individually": "Klasörleri tek tek açın.",
+      "read-only": "Dosya sistemi salt okunurdur.",
+      "write-not-permitted": "Bu klasöre yazmaya izin verilmiyor."
+    },
+    "group": {
+      "by": "Gruplandırma Ölçütü",
+      "modified": "Değiştirilme Tarihi",
+      "none": "Yok",
+      "unsupported-view": "Gruplandırma, Liste ve Izgara görünümlerinde kullanılabilir."
+    },
+    "menu": {
+      "add-heading": "Başlık Ekle…",
+      "add-separator": "Aşağıya Ayırıcı Ekle",
+      "change-icon": "Simgeyi Değiştir…",
+      "close-pane": "Bölmeyi Kapat",
+      "close-window": "Pencereyi Kapat",
+      "copy-location": "Konumu Kopyala",
+      "copy-other-pane": "Diğer Bölmeye Kopyala",
+      "empty-trash": "Çöp Kutusunu Boşalt…",
+      "hide-network": "Ağı Gizle",
+      "hide-recent": "Son Kullanılanları Gizle",
+      "move-down": "Aşağı Taşı",
+      "move-left": "Sola Taşı",
+      "move-other-pane": "Diğer Bölmeye Taşı",
+      "move-right": "Sağa Taşı",
+      "move-up": "Yukarı Taşı",
+      "new-folder-button": "Yeni Klasör Düğmesi",
+      "new-pane": "Yeni Bölme",
+      "new-tab": "Yeni Sekme",
+      "new-window": "Yeni Pencere",
+      "open-in": "Şurada aç",
+      "other-pane": "Diğer Bölme",
+      "parent-folder-button": "Ana Klasör Düğmesi",
+      "paste-into-folder": "Klasöre Yapıştır",
+      "path": "Yol",
+      "pin-missing": "Bu pin artık mevcut değil.",
+      "remove-heading": "Başlığı Kaldır",
+      "remove-separator": "Ayırıcıyı Kaldır",
+      "rename": "Yeniden adlandır…",
+      "rename-heading": "Başlığı Yeniden Adlandır…",
+      "rename-place": "Yeri Yeniden Adlandır…",
+      "reset-button-order": "Düğme Sırasını Sıfırla",
+      "reset-column-order": "Sütun Sırasını Sıfırla",
+      "reset-column-visibility": "Sütun Görünürlüğünü Sıfırla",
+      "reset-column-width": "Sütun Genişliğini Sıfırla",
+      "reset-column-widths": "Tüm Sütun Genişliklerini Sıfırla",
+      "search-field": "Arama Alanı",
+      "separator-missing": "Bu ayırıcı artık mevcut değil.",
+      "show-all-columns": "Tüm Sütunları Göster",
+      "sibling-folders": "Kardeş Klasörleri",
+      "siblings-empty": "Kardeş klasör yok",
+      "siblings-loading": "Klasörler yükleniyor…",
+      "siblings-truncated": "İlk 256 klasör; herkese açık ebeveyn",
+      "siblings-unavailable": "Klasörler kullanılamıyor",
+      "sidebar-button": "Kenar Çubuğu Düğmesi",
+      "sort": "Sırala",
+      "sort-button": "Sırala Düğmesi",
+      "split-view": "Bölünmüş Görünüm",
+      "targets-changed": "Klasör veya hedefler değişti. Menüyü tekrar açın.",
+      "unpin": "Sabitlemeyi kaldır",
+      "view-switch": "Görünüm Değiştirici"
+    },
+    "navigation": {
+      "edit-location": "Konumu Düzenle",
+      "home": "Ana Sayfa",
+      "no-next": "Sonraki klasör yok.",
+      "no-parent": "Bu konumun üst klasörü yok.",
+      "no-previous": "Önceki klasör yok.",
+      "not-loading": "Hiçbir şey yüklenmiyor.",
+      "parent": "Ana Klasör",
+      "refresh": "Yenile",
+      "search": "Dosyaları Ara",
+      "stop": "Yüklemeyi Durdur"
+    },
+    "open": {
+      "already-in-folder": "İçeren klasör zaten açık.",
+      "containing-folder": "İçeren Klasörde Göster",
+      "link-target": "Bağlantı Hedefini Göster",
+      "with": "Şununla Aç…"
+    },
+    "operation": {
+      "busy": "Başka bir dosya işlemi hâlâ bitiyor.",
+      "native-only": "Bu işlem şu anda yalnızca yerel dosyaları desteklemektedir.",
+      "provider-denied": "Sağlayıcı seçilen her öğede bu işleme izin vermiyor.",
+      "redo-unavailable": "Şu anda hiçbir dosya işlemi yeniden yapılamaz.",
+      "undo-unavailable": "Şu anda hiçbir dosya işlemi geri alınamaz."
+    },
+    "pattern": {
+      "empty": "Bir desen girin.",
+      "invalid": "En fazla 256 bayttan oluşan geçerli bir UTF-8 modeli kullanın."
+    },
+    "pin": {
+      "already-pinned": "Bu klasörler zaten sabitlenmiştir.",
+      "current-folder": "Bu Klasörü Kenar Çubuğuna Sabitle",
+      "label": "Kenar Çubuğuna Sabitle",
+      "not-pinnable": "Bu konum sabitlenemez.",
+      "not-pinnable-items": "Yalnızca Çöp Kutusu dışındaki klasörler sabitlenebilir.",
+      "not-pinned": "Bu klasörler sabitlenmez.",
+      "reload": "Sabitlemeleri Yeniden Yükle",
+      "reload-required": "Geçerli pinleri düzenlemeden önce yeniden yükleyin veya kaydetme işleminin bitmesini bekleyin.",
+      "remove": "Sabitlemeyi kaldır",
+      "remove-current": "Bu Klasörün Sabitlemesini Kaldır",
+      "saving": "Pinler kaydediliyor.",
+      "state-changed": "Pin durumu değişti."
+    },
+    "preview": {
+      "label": "Önizleme",
+      "needs-one": "Önizlemek için bir öğe seçin.",
+      "show": "Önizlemeyi Göster"
+    },
+    "recent": {
+      "already-empty": "En son zaten boş.",
+      "clear": "Son Kullanılanları Temizle…",
+      "files-only": "En son yalnızca dosyaları listeler. Değiştirmek için klasöründe bir tane gösterin.",
+      "needs-open": "Önce Son Kullanılanlar bölümünü açın.",
+      "needs-selection": "Son öğeleri seçin.",
+      "not-file": "Bu son öğe artık bir dosyayı adlandırmıyor.",
+      "remove": "Son Kullanılanlardan Kaldır",
+      "updating": "Son liste halen güncellenmektedir."
+    },
+    "rename": {
+      "batch-mixed-folders": "Toplu yeniden adlandırma, tek bir yerel klasördeki tanımlanmış öğeleri gerektirir.",
+      "batch-too-many": "Toplu yeniden adlandırma için en fazla 4096 öğe seçin.",
+      "label": "Yeniden adlandır…"
+    },
+    "run": {
+      "needs-program": "Bir program seçin ve dosya işlemlerinin bitmesini bekleyin.",
+      "not-executable": "Önce bu dosyanın Özellikler'de yürütülmesine izin verin.",
+      "not-native": "Çalıştırmak, Çöp Kutusu dışında yerel bir program gerektirir.",
+      "program": "Program Olarak Çalıştır",
+      "terminal": "Terminalde Çalıştır",
+      "terminal-unsupported": "Terminalde Çalıştırmak için xdg-terminal-exec ve bir program veya komut dosyası gerekir."
+    },
+    "scripts": {
+      "label": "Komut dosyaları",
+      "native-files-only": "Komut dosyaları şu anda Çöp Kutusu dışındaki yerel dosyaları kabul etmektedir.",
+      "native-folder-only": "Komut dosyaları, Çöp Kutusu’nun dışında yerel bir klasör gerektirir."
+    },
+    "selection": {
+      "all": "Tümünü Seç",
+      "by-pattern": "Desene Göre Seç…",
+      "clear": "Seçimi Temizle",
+      "invert": "Seçimi Ters Çevir",
+      "label": "Seçim…",
+      "listing-unavailable": "Liste seçime uygun değil.",
+      "metadata-missing": "Öğe meta verileri kullanılamıyor. Yenileyin ve tekrar deneyin.",
+      "needs-accessible": "Çöp Kutusu dışındaki erişilebilir yerel, cihaz veya desteklenen uzak dosya veya klasörleri seçin.",
+      "needs-item": "Önce bir öğe seçin.",
+      "needs-link": "Bir bağlantı seçin.",
+      "needs-local-idle": "Bir yerel klasör seçin ve dosya işlemlerinin bitmesini bekleyin.",
+      "needs-native-folder": "Erişilebilir bir yerel klasör seçin.",
+      "needs-native-one": "Bir yerel dosya, klasör veya sembolik bağlantı seçin.",
+      "needs-one": "Tam olarak bir öğe seçin.",
+      "needs-readable": "Okunabilir dosya veya klasörleri seçin.",
+      "needs-supported": "Yerel veya desteklenen uzak dosya veya klasörleri seçin.",
+      "no-items": "Görünür öğe yok.",
+      "read-not-permitted": "Bu öğenin okunmasına izin verilmez.",
+      "single-choice": "Yalnızca bir öğe seçilebilir.",
+      "too-many": "Mevcut bir listeden en fazla 4096 yerel öğe seçin."
+    },
+    "sort": {
+      "ascending": "Artan",
+      "descending": "Azalan",
+      "folders-first": "Önce Klasörler",
+      "hidden-last": "Gizli Son",
+      "label": "Sırala…"
+    },
+    "terminal": {
+      "not-native": "Terminaller yerel bir klasör gerektirir.",
+      "open-here": "Terminali Buradan Açın",
+      "open-in": "Terminalde Aç",
+      "unavailable": "Terminal mevcut değil. Ayarlar > Genel > Terminal'i kontrol edin."
+    },
+    "trash": {
+      "already-empty": "Çöp Kutusu zaten boş.",
+      "delete-permanently": "Kalıcı Olarak Sil…",
+      "empty": "Çöp Kutusunu Boşalt…",
+      "loading": "Çöp Kutusu’nun yüklenmesi bitene kadar bekleyin.",
+      "move": "Çöp Kutusu’na Taşı",
+      "needs-deletable": "Desteklenen bir konumdaki silinebilir öğeleri seçin.",
+      "needs-trashed": "Önce doğrudan Çöp Kutusu'ndaki öğeleri seçin.",
+      "origin-unavailable": "Orijinal konum mevcut değil.",
+      "origin-unavailable-some": "Seçilen bir veya daha fazla öğe için orijinal konum kullanılamıyor.",
+      "provider-denied": "Bu öğeler Çöp Kutusu sağlayıcısı tarafından değiştirilemez.",
+      "restore": "Geri yükle",
+      "restore-first": "Bu öğeyi açmadan önce geri yükleyin.",
+      "show-origin": "Orijinal Konumu Göster",
+      "unavailable": "Çöp Kutusu kullanılamıyor.",
+      "unavailable-busy": "Çöp Kutusu kullanılamıyor veya başka bir işlem hâlâ bitiyor."
+    },
+    "view": {
+      "already-default": "Bu klasör zaten varsayılan görünümü kullanıyor.",
+      "columns": "Sütun Görünümü",
+      "grid": "Izgara Görünümü",
+      "list": "Liste Görünümü",
+      "per-folder-off": "Ayarlar'da klasör bazında görünümler kapalı.",
+      "show-hidden": "Gizli Dosyaları Göster",
+      "show-sidebar": "Kenar Çubuğunu Göster",
+      "use-default": "Bu Klasör için Varsayılan Görünümü Kullan"
+    }
+  },
+  "app": {
+    "limit": {
+      "pages": "Tarayıcı sayfa sınırına ulaşıldı.",
+      "tabs": "Başka bir sekmeyi açmadan önce bir sekmeyi kapatın.",
+      "tabs-window": "Başka bir pencere açmadan önce bir sekmeyi kapatın."
+    },
+    "setup": {
+      "select-placeholder": "Seç…"
+    },
+    "tab": {
+      "close-tooltip": "Sekmeyi kapat",
+      "new-tooltip": "Yeni sekme"
+    },
+    "tab-menu": {
+      "close": "Sekmeyi Kapat",
+      "duplicate": "Sekmeyi Kopyala",
+      "move-new-window": "Sekmeyi Yeni Pencereye Taşı",
+      "move-next-window": "Sekmeyi Sonraki Pencereye Taşı",
+      "new": "Yeni Sekme",
+      "reopen-closed": "Kapatılan Sekmeyi Yeniden Aç",
+      "split-view": "Bölünmüş Görünüm",
+      "swap-panes": "Bölmeleri Değiştir"
+    },
+    "toolbar": {
+      "split-view": "Bölünmüş görünüm"
+    },
+    "window": {
+      "close": "Pencereyi kapat",
+      "minimize": "Pencereyi simge durumuna küçült",
+      "toggle-maximized": "Büyütülmüş duruma getir"
+    }
+  },
+  "archive": {
+    "action": {
+      "label": "Arşiv"
+    },
+    "batch": {
+      "cancelled": "Arşiv toplu işlemi iptal edildi.",
+      "inspect-failed": "Arşiv yolları incelenemedi: {error}",
+      "replaces-source": "Çıktı klasörü seçilen kaynak arşivin yerini alacaktır.",
+      "start-failed": "Arşiv çıkarma işlemi başlatılamadı."
+    },
+    "compression": {
+      "balanced": "Dengeli",
+      "fast": "Hızlı",
+      "label": "Sıkıştırma",
+      "maximum": "Maksimum"
+    },
+    "conflict": {
+      "extract-hint": "Her iki alıntıyı da ayrı, numaralı bir klasörde saklayın. Mevcut dosyalar oldukları yerde kalır.",
+      "extract-title": "Çıkarma Yolu Zaten Mevcut"
+    },
+    "count": {
+      "files": "{count} dosya",
+      "files-plural": "{count} dosya",
+      "folders": "{count} klasör",
+      "folders-plural": "{count} klasör",
+      "items": "{count} öğe",
+      "items-plural": "{count} öğe"
+    },
+    "destination": {
+      "extension-mismatch": "Seçilen format için dosya adı uzantısını kullanın.",
+      "missing": "Bir hedef klasör girin.",
+      "no-parent": "Kaynağın hedef ebeveyni yok.",
+      "not-native": "Yerel bir hedef klasör seçin."
+    },
+    "dialog": {
+      "compress-confirm": "Sıkıştır",
+      "destination-label": "Hedef Klasör",
+      "extract-confirm": "Çıkar",
+      "extract-hint": "Yeni bir klasöre çıkartın. Mevcut klasörler bir çakışma kararı gerektiriyor.",
+      "extract-many-hint": "{count} arşivleri bu mevcut klasörün içindeki ayrı klasörlere çıkarın. Mevcut çıktı klasörleri bir çakışma kararı gerektiriyor.",
+      "extract-many-title": "Arşivleri Çıkart",
+      "extract-title": "Arşivi Çıkart",
+      "name-label": "Arşiv Adı",
+      "output-folder-label": "Yeni Çıktı Klasörü"
+    },
+    "entry": {
+      "conflicting-types": "Arşiv girişlerinin çelişkili türleri var.",
+      "duplicate-names": "Arşiv yinelenen dosya adları içeriyor.",
+      "empty-name": "Arşivde boş bir dosya adı var.",
+      "negative-size": "Arşiv negatif dosya boyutu içeriyor.",
+      "size-inconsistent": "Arşiv dosyası boyutu tutarsız veya çıktı sınırını aşıyor.",
+      "sparse-invalid": "Arşiv geçersiz seyrek dosya uzantıları içeriyor.",
+      "special-unsupported": "Arşiv desteklenmeyen özel bir dosya içeriyor.",
+      "traverses-link": "Arşiv girişi bir dosya veya bağlantıdan geçer."
+    },
+    "error": {
+      "backend-failed": "Arşiv arka ucu başarısız oldu.",
+      "cancelled": "Arşivleme işlemi iptal edildi.",
+      "damaged": "Arşiv hasarlı veya eksik.",
+      "expanded-size-limit": "Arşiv, genişletilmiş boyut sınırını aşıyor.",
+      "extract-start-failed": "Çıkarma işlemi başlatılamadı.",
+      "item-open-failed": "Arşiv öğesi açılamadı",
+      "native-only": "Arşivler şu anda yalnızca yerel dosya ve klasörleri desteklemektedir.",
+      "no-writer": "Arşiv yazarı mevcut değil.",
+      "publish-start-failed": "Arşiv yayını başlatılamadı.",
+      "read-failed": "Bu arşiv okunamadı.",
+      "source-inspect-failed": "Arşiv kaynağı incelenemedi",
+      "start-failed": "Arşivleme işlemi başlatılamadı.",
+      "time-limit": "Arşivleme işlemi süre sınırını aştı.",
+      "too-many-entries": "Arşivde çok fazla giriş var.",
+      "utf8-locale-missing": "UTF-8 arşiv yerel ayarı mevcut değil."
+    },
+    "extract": {
+      "close-failed": "Çıkarılan veriler kapatılamadı",
+      "finish-failed": "Çıkarılan veriler tamamlanamadı",
+      "folder-failed": "Çıkarılan klasör oluşturulamadı",
+      "folder-permissions-failed": "Klasör izinleri ayarlanamadı",
+      "link-failed": "Çıkarılan bağlantı oluşturulamadı",
+      "permissions-failed": "Çıkarılan izinler ayarlanamadı",
+      "publish-failed": "Çıkarılan dosya yayınlanamadı",
+      "stage-7z-failed": "Çıkarılan 7z verileri aşamalandırılamadı",
+      "staging-failed": "Arşiv aşamalandırması hazırlanamadı",
+      "write-failed": "Çıkarılan veriler yazılamadı"
+    },
+    "extraction-offer": {
+      "invalid": "Geçersiz arşiv çıkarma teklifi.",
+      "local-path-required": "Bu çıkarma teklifi yerel bir UTF-8 klasör yolu gerektirir.",
+      "not-acknowledged": "Kaynak, çıkarma talebini kabul etmedi.",
+      "not-folder": "Çıkarma hedefi bir klasör değil.",
+      "not-permitted": "Çıkarma hedefine yazmaya izin verilmez."
+    },
+    "hard-link": {
+      "chain-too-deep": "Arşiv sabit bağlantı zinciri çok derin.",
+      "size-limit": "Arşiv sabit bağlantıları genişletilmiş boyut sınırını aşıyor.",
+      "target-cyclic": "Arşivde eksik veya döngüsel bir sabit bağlantı hedefi var.",
+      "target-invalid": "Arşivde geçersiz bir sabit bağlantı hedefi var.",
+      "target-not-regular": "Arşiv sabit bağlantısı normal bir dosyayı hedeflemez."
+    },
+    "icon": {
+      "folder": "Klasör",
+      "link": "Bağlantı",
+      "review-link": "Bağlantı (inceleme)"
+    },
+    "input": {
+      "folder-replaced": "Arşiv klasörü taşındı veya değiştirildi.",
+      "ordinary-file-required": "Bu sağlayıcı sıradan bir arşiv dosyası gerektirir.",
+      "part-changed": "Bir arşiv kısmı değiştirildi. Arşiv içeriğini yeniden yükleyin.",
+      "part-read-failed": "Arşiv kısmı okunamadı",
+      "part-truncated": "Bu işlem sırasında arşivin bir kısmı kesildi.",
+      "seek-before-start": "Arşiv araması girişten önce yapılır.",
+      "seek-origin-invalid": "Geçersiz arşiv arama kaynağı.",
+      "seek-past-end": "Arşiv araması giriş aralığını aşıyor.",
+      "seekable-size-limit": "Arşiv, aranabilir giriş boyutu sınırını aşıyor.",
+      "size-invalid": "Arşiv boş, özel veya birleşik giriş boyutu sınırını aşıyor.",
+      "work-limit": "Arşiv, girdi-çalışma sınırını aştı."
+    },
+    "link": {
+      "cyclic": "Arşivin döngüsel bir bağlantı zinciri vardır.",
+      "escapes-folder": "Arşiv bağlantısı çıkarma klasöründen çıkar.",
+      "escapes-via-link": "Arşiv bağlantısı başka bir bağlantı üzerinden çıkıyor.",
+      "next": "Sonraki Bağlantı",
+      "position": "Bağlantı {index} / {total}",
+      "restore": "Bağlantıları Geri Yükle",
+      "review-hint": "Bu bağlantılar çıkarılan klasörün dışına işaret edebilir veya bir döngü oluşturabilir. Yalnızca arşive güveniyorsanız bunları geri yükleyin. Bağlantıları atlarsanız diğer dosyalar yine çıkarılır.",
+      "review-title": "Sembolik Bağlantıları İncele",
+      "skip": "Bağlantıları Atla",
+      "too-deep": "Arşiv bağlantısı çok derin."
+    },
+    "password": {
+      "confirm-label": "Şifreyi Onayla",
+      "encryption-hint": "ZIP AES-256 dosya içeriğini korur. Dosya adları görünür kalır.",
+      "mismatch": "Şifreler eşleşmiyor.",
+      "missing": "Bir şifre girin.",
+      "optional-label": "Şifre (isteğe bağlı)",
+      "prompt": "Seçilen dosyaların kilidini açmak için şifreyi girin.",
+      "request-expired": "Bu şifre isteği artık aktif değil.",
+      "title": "Arşiv Şifresi",
+      "unlock": "Kilidi aç",
+      "unlock-failed": "Verilerin kilidi açılamadı. Şifreyi veya arşiv bütünlüğünü kontrol edin.",
+      "wrong": "Bu şifre seçilen tüm dosyaların kilidini açmadı. Başka bir şifre deneyin."
+    },
+    "path": {
+      "missing": "Arşiv girişinin yol adı yok.",
+      "nonportable": "Arşiv mutlak veya taşınabilir olmayan bir yol adı içeriyor.",
+      "parent-traversal": "Arşiv bir üst yol geçişi içeriyor.",
+      "too-deep": "Arşiv yolları çok derin.",
+      "too-long": "Arşiv yol adı çok uzun."
+    },
+    "progress": {
+      "processing": "{count} giriş işleniyor · {size}",
+      "processing-plural": "{count} giriş işleniyor · {size}",
+      "reading": "Arşiv okunuyor…"
+    },
+    "provider": {
+      "data-oversize": "Arşiv verileri beklenen boyutu aşıyor.",
+      "output-limit": "Arşiv sağlayıcı çıktısı sınırını aşıyor.",
+      "output-prepare-failed": "Özel arşiv çıktısı hazırlanamadı",
+      "output-read-failed": "Arşiv sağlayıcı çıktısı okunamadı.",
+      "output-write-failed": "Arşiv sağlayıcı çıktısı yazılamadı",
+      "password-channel-failed": "Arşiv şifresi kanalı oluşturulamadı",
+      "password-pass-failed": "Arşiv şifresi geçilemedi",
+      "source-pass-failed": "Tutulan arşiv kaynağı aktarılamadı",
+      "start-failed": "Arşiv sağlayıcı başlatılamadı.",
+      "terminated": "Arşiv sağlayıcı tamamlanmadan sonlandırıldı.",
+      "wait-failed": "Arşiv sağlayıcıyı bekleyemedim."
+    },
+    "rar": {
+      "end-checksum-invalid": "RAR son başlık sağlama toplamı geçersiz.",
+      "header-invalid": "RAR arşivinde geçersiz veya kesilmiş bir başlık var.",
+      "member-checksum-invalid": "RAR üye sağlama toplamı geçersiz.",
+      "member-metadata-limit": "RAR üye başlıkları meta veri sınırını aşıyor.",
+      "multipart-unsupported": "Çok parçalı RAR arşivleri henüz desteklenmemektedir.",
+      "too-many-trailers": "RAR'da çok fazla sonda başlık var.",
+      "trailer-metadata-limit": "RAR sondaki başlıklar meta veri sınırını aşıyor."
+    },
+    "reader": {
+      "changed-before-extract": "Arşiv çıkarılmadan önce değiştirildi.",
+      "changed-during-password": "Arşiv şifresini beklerken değişti. Tekrar başla.",
+      "changed-reload": "Arşiv değişti. Çıkarmadan önce içeriğini yeniden yükleyin.",
+      "container-limit": "Sıkıştırılmış arşiv, kodu çözülmüş kapsayıcı sınırını aşıyor.",
+      "default-name": "Arşiv",
+      "encrypted-links-unsupported": "Şifrelenmiş 7z bağlantısı meta verileri henüz desteklenmiyor.",
+      "expanded-size-limit": "Arşiv, genişletilmiş boyut sınırını aşıyor.",
+      "init-failed": "Arşiv okuyucusu başlatılamadı.",
+      "member-not-produced": "7-Zip komutu beklenen bir üye oluşturmadı.",
+      "metadata-limit": "Arşiv içerikleri meta veri sınırını aşıyor.",
+      "no-container": "Sıkıştırılmış arşivin kodu çözülmüş kabı yoktur.",
+      "not-compressed": "Dosya sıkıştırılmamış.",
+      "open-one-member": "Açmak için normal bir arşiv üyesi seçin.",
+      "output-limit": "Arşiv verileri çıktı sınırını aşıyor.",
+      "rar-trailer-truncated": "RAR arşivinin kesik bir son başlığı var.",
+      "selection-gone": "Artık arşiv seçimi mevcut değil.",
+      "storage-size-range": "Arşiv depolama boyutu desteklenen aralığı aşıyor."
+    },
+    "sevenzip": {
+      "catalog-limit": "7z kataloğu meta veri sınırını aşıyor.",
+      "command-required": "Şifrelenmiş 7z ve RAR arşivleri için 7-Zip komutunun (7zz veya 7z) yüklü olması gerekir.",
+      "encrypted-links-unsupported": "Şifrelenmiş 7z bağlantısı meta verileri henüz desteklenmiyor.",
+      "extract-limit": "7-Zip komutu bu arşivi kendi sınırları dahilinde çıkaramadı.",
+      "header-invalid": "7z başlığı hasarlı veya eksik.",
+      "header-unlock-failed": "7z başlığının kilidi açılamadı.",
+      "listing-invalid": "7-Zip komutu geçersiz bir liste döndürdü.",
+      "members-unlock-failed": "Seçilen 7z üyelerinin kilidi açılamadı.",
+      "metadata-limit": "Arşiv içerikleri meta veri sınırını aşıyor.",
+      "output-prepare-failed": "7z çıktısı hazırlanamadı",
+      "output-read-failed": "7-Zip çıktısı okunamadı",
+      "path-not-absolute": "7-Zip komut yolu mutlak olmalıdır.",
+      "read-failed": "7-Zip komutu bu arşivi okuyamadı."
+    },
+    "split-zip": {
+      "enumerate-failed": "Bölünmüş ZIP parçaları numaralandırılamadı",
+      "first-missing": "Bölünmüş ZIP ​​kısmı 001 eksik.",
+      "inspect-failed": "Bölünmüş ZIP parçaları incelenemedi",
+      "not-distinct": "Bölünmüş ZIP ​​parçaları farklı normal dosyalar olmalıdır.",
+      "open-first": "İlk bölünmüş ZIP ​​parçasını (.zip.001) açın.",
+      "part-missing": "Bölünmüş ZIP ​​kısmı {part} eksik.",
+      "second-missing": "Split ZIP kısmı 002 eksik. Tüm parçaları aynı klasörde tutun.",
+      "set-changed": "Bölünmüş ZIP ​​parça kümesi değişti. Arşiv içeriğini yeniden yükleyin.",
+      "wrong-start": "Bölünmüş ZIP parçaları 001'den başlar."
+    },
+    "staging": {
+      "create-failed": "Özel arşiv hazırlama depolama alanı oluşturulamadı.",
+      "not-enough-space": "Seçilen arşiv dosyalarını çıkarmak için yeterli alan yok.",
+      "remove-failed": "Özel arşiv hazırlama işlemi kaldırılamadı: {error}",
+      "space-check-failed": "Kullanılabilir arşiv depolama alanı incelenemedi"
+    },
+    "status": {
+      "cancelled": "Arşivleme işlemi iptal edildi.",
+      "complete": "Arşivleme işlemi tamamlandı.",
+      "skipped": "Arşivleme işlemi atlandı."
+    },
+    "type": {
+      "label": "Arşiv"
+    },
+    "view": {
+      "close": "Arşivi kapat",
+      "compressed-file": "{format} sıkıştırılmış dosya",
+      "encrypted": "Şifreli",
+      "extract": "Çıkar…",
+      "extract-here": "Buraya Çıkar",
+      "extract-here-tooltip": "Arşivin yanındaki bir klasöre çıkartın",
+      "extract-selected": "Seçilenleri Çıkar…",
+      "extract-selected-here": "Seçilenleri Buraya Çıkar",
+      "extract-tooltip": "Nereden çıkarılacağını seçin",
+      "parent-folder": "Ana arşiv klasörü",
+      "read-only": "Salt okunur",
+      "reload": "Arşivi yeniden yükle",
+      "single-file-hint": "Sıkıştırılmış dosyayı bu tek dosyaya açar. Boyutu ancak çıkarıldıktan sonra bilinir.",
+      "sort-tooltip": "{column}'ye göre sırala; geri almak için tekrar tıklayın",
+      "title": "Arşiv",
+      "unpacked-size": "{size} açılmış"
+    },
+    "writer": {
+      "aes-unavailable": "AES-256 ZIP şifrelemesi bu formatta kullanılamaz.",
+      "enumerate-failed": "Arşiv kaynağı numaralandırılamadı",
+      "folder-changed": "Bir arşiv kaynak klasörü değişti.",
+      "format-unavailable": "Arşiv yazma formatı kullanılamıyor.",
+      "inspect-failed": "Arşiv kaynağı incelenemedi",
+      "link-metadata-limit": "Arşiv bağlantısı adları meta veri sınırını aşıyor.",
+      "link-read-failed": "Arşiv kaynağı bağlantısı okunamadı.",
+      "name-metadata-limit": "Arşiv kaynağı adları meta veri sınırını aşıyor.",
+      "password-invalid": "NUL karakter içermeyen en fazla 1024 baytlık bir şifre kullanın.",
+      "paths-invalid": "Arşiv yolları yineleniyor veya çok derin.",
+      "replaces-input": "Bir arşiv, girdilerinden birinin yerini alamaz.",
+      "source-changed": "Bir arşiv kaynağı değişti.",
+      "source-changed-reading": "Okuma sırasında bir arşiv kaynağı değişti.",
+      "source-incomplete": "Bir arşiv kaynağı tamamen okunamadı.",
+      "source-replaced": "Bir arşiv kaynağı değiştirildi.",
+      "source-size-invalid": "Bir arşiv kaynağının geçersiz boyutu var.",
+      "special-file": "Özel dosyalar sıkıştırılamaz.",
+      "staging-size-limit": "Sıkıştırılmış arşiv, hazırlama boyutu sınırını aşıyor.",
+      "sync-failed": "Arşiv senkronize edilemedi",
+      "write-failed": "Sıkıştırılmış arşiv yazılamadı"
+    },
+    "xz": {
+      "alloc-failed": "XZ kod çözücü için bellek ayrılamadı.",
+      "container-limit": "Sıkıştırılmış arşiv, kodu çözülmüş kapsayıcı sınırını aşıyor.",
+      "corrupt": "XZ arşivi bozuk veya kesilmiş.",
+      "memory-limit": "XZ arşivi kod çözücü bellek sınırını aşıyor.",
+      "unsupported": "XZ arşivi desteklenmeyen sıkıştırma veya bütünlük kontrolleri kullanıyor."
+    }
+  },
+  "clipboard": {
+    "drop": {
+      "invalid-extraction": "Geçersiz arşiv çıkarma teklifi.",
+      "invalid-list": "Geçersiz bırakılan dosya listesi: {error}",
+      "read-failed": "Bırakılan dosya listesi kaynak uygulamadan okunamadı."
+    }
+  },
+  "common": {
+    "accessed": "Erişildi",
+    "album": "Albüm",
+    "artist": "Sanatçı",
+    "aspect-ratio": "En Boy Oranı",
+    "audio-codec": "Ses Kodeği",
+    "back": "Geri",
+    "bit-rate": "Bit Hızı",
+    "cancel": "İptal",
+    "cancelled": "İptal edildi",
+    "cancelled-message": "İptal edildi.",
+    "close": "Kapat",
+    "color-space": "Renk Uzayı",
+    "copy": "Kopyala",
+    "copy-report": "Raporu Kopyala",
+    "create": "Oluştur",
+    "created": "Oluşturuldu",
+    "creating": "Oluşturuluyor…",
+    "cut": "Kes",
+    "date-photographed": "Fotoğraf Tarihi",
+    "details": "Ayrıntılar",
+    "dimensions": "Boyutlar",
+    "duration": "Süre",
+    "failed": "Başarısız",
+    "file-system": "Dosya Sistemi",
+    "forward": "İleri",
+    "frame-rate": "Kare Hızı",
+    "genre": "Tür",
+    "group": "Grup",
+    "height": "Yükseklik",
+    "items": "Öğeler",
+    "location": "Konum",
+    "modified": "Değiştirildi",
+    "name": "Ad",
+    "open": "Aç",
+    "orientation": "Yön",
+    "owner": "Sahip",
+    "paste": "Yapıştır",
+    "permissions": "İzinler",
+    "pixel-format": "Piksel Biçimi",
+    "properties": "Özellikler",
+    "reading-metadata": "Öğe meta verileri okunuyor…",
+    "redo": "Yinele",
+    "release-year": "Yayın Yılı",
+    "rename": "Yeniden Adlandır",
+    "renaming": "Yeniden adlandırılıyor…",
+    "replace": "Değiştir",
+    "saving": "Kaydediliyor…",
+    "select-all": "Tümünü Seç",
+    "settings": "Ayarlar",
+    "size": "Boyut",
+    "skipped": "Atlandı",
+    "track": "Parça",
+    "type": "Tür",
+    "undo": "Geri al",
+    "unknown": "Bilinmiyor",
+    "unknown-error": "Bilinmeyen hata.",
+    "video-codec": "Video Kodeği",
+    "width": "Genişlik"
+  },
+  "create": {
+    "dialog": {
+      "save": "Kaydet"
+    },
+    "error": {
+      "busy": "Bir yaratım daha tamamlanmak üzere.",
+      "destination-changed": "Hedef değişti. Bu iletişim kutusunu kapatın ve tekrar deneyin.",
+      "destination-gone": "Hedef klasör artık mevcut değil.",
+      "destination-unavailable": "Hedef kullanılamıyor. Bu iletişim kutusunu kapatın ve tekrar deneyin.",
+      "failed": "Oluşturulamadı: {error}",
+      "no-paste-folder": "Bir görüntüyü yapıştırmak için kullanılabilir bir yazılabilir klasör açın.",
+      "no-writable-folder": "Bir dosya veya klasör oluşturmak için kullanılabilir bir yazılabilir klasörü açın.",
+      "not-linkable": "Bu öğe şu anda bağlanamıyor.",
+      "redo-failed": "Oluşturma işlemi yinelenemedi: {error}",
+      "source-no-parent": "Kaynağın bulunduğu klasör yok.",
+      "source-unavailable": "Kaynak mevcut değil. Bu iletişim kutusunu kapatın ve tekrar deneyin.",
+      "undo-failed": "Oluşturma işlemi geri alınamadı: {error}"
+    },
+    "history": {
+      "changed-early": "Oluşturulan öğe, geçmiş kaydedilmeden önce değiştirildi.",
+      "changed-reversing": "Öğe, oluşturmanın geri alınması sırasında değişti.",
+      "cleanup-failed": "İşlem tamamlandı ancak özel klasörü kaldırılamadı: {path}",
+      "invalid-entry": "Geçersiz oluşturma geçmişi girişi.",
+      "item-changed": "Oluşturulan öğe değişti. Oluşturma geçmişi artık geçerli değil.",
+      "item-replaced": "Oluşturulan öğe değiştirildi. Oluşturma geçmişi artık geçerli değil.",
+      "link-source-changed": "Tutulan bağlantı kaynağı değişti.",
+      "link-too-long": "Tutulan bağlantı hedefi geçmiş sınırını aşıyor.",
+      "mode-not-restored": "Klasör oluşturuldu ancak modu/geçmişi geri yüklenemedi: {error}",
+      "non-native": "Oluşturma geçmişi yerel bir klasör gerektirir.",
+      "parent-changed": "İçerdiği klasör değişti. Oluşturma geçmişi artık geçerli değil.",
+      "recovery-failed": "Kurtarma tamamlanamadı; incele {path}",
+      "reversal-cancelled": "Oluşturma işlemini geri alma iptal edildi.",
+      "type-changed": "Oluşturulan öğenin türü değişti."
+    },
+    "link": {
+      "default-name": "{name} bağlantısı",
+      "destination-label": "Hedef Klasör",
+      "destination-required": "Bir hedef klasör girin.",
+      "hard": "Sabit Bağlantı",
+      "not-link": "Bu öğe bir bağlantı değildir.",
+      "symbolic": "Sembolik Bağlantı",
+      "target-missing": "Bağlantının hedefi artık mevcut değil.",
+      "title": "Bağlantı Oluştur",
+      "type-label": "Bağlantı Türü"
+    },
+    "menu": {
+      "document": "Yeni Belge",
+      "file": "Yeni Dosya",
+      "folder": "Yeni Klasör"
+    },
+    "paste": {
+      "default-name": "Yapıştırılan resim",
+      "title": "Resmi Yapıştır"
+    },
+    "service": {
+      "cleanup-failed": "Öğe oluşturuldu ancak özel klasörü kaldırılamadı: {path}",
+      "destination-changed": "Hedef klasör değişti. Bu iletişim kutusunu kapatın ve tekrar deneyin.",
+      "hard-link-files": "Sabit bağlantılar, sembolik bağları takip etmeden yalnızca normal dosyalar için kullanılabilir.",
+      "hard-link-filesystem": "Sabit bağlantılar aynı dosya sisteminde bir hedef gerektirir.",
+      "non-native": "Yerel bir hedef klasör seçin.",
+      "selection-changed": "Seçilen öğe değişti. Tekrar seçin.",
+      "source-replaced": "Kaynak taşındı veya değiştirildi. Bu iletişim kutusunu kapatın ve tekrar seçin.",
+      "template-changed": "Şablon değişti.",
+      "template-changed-reopen": "Şablon değişti. Bu iletişim kutusunu kapatın ve tekrar seçin.",
+      "unsupported-folder": "Yerel veya yönetici klasörünü seçin."
+    },
+    "stage": {
+      "cancelled": "Oluşturma iptal edildi.",
+      "exchange-changed": "Değiştirilecek ürün değişti.",
+      "folder-changed": "Özel oluşturma klasörü değişti.",
+      "item-changed": "Aşamalı öğe değişti.",
+      "source-changed": "Kopyalama sırasında oluşturma kaynağı değişti."
+    },
+    "template": {
+      "disabled": "Şablonlar klasörü devre dışı bırakıldı.",
+      "from": "{template}'dan itibaren",
+      "limit-reached": "Şablon listesi sınırına ulaşıldı",
+      "loading": "Şablonlar yükleniyor…",
+      "none": "Belge şablonu yok",
+      "not-configured": "Hiçbir Şablon klasörü yapılandırılmadı.",
+      "not-regular": "Şablon normal bir dosya değil.",
+      "read-failed": "Bazı şablonlar okunamadı.",
+      "read-failed-detail": "Bazı şablonlar okunamadı: {error}",
+      "unavailable": "Şablonlar klasörü kullanılamıyor."
+    },
+    "toast": {
+      "link-created": "Bağlantı {location} tarihinde oluşturuldu",
+      "redone": "Oluşturma işlemi yinelendi.",
+      "reversal-attention": "Yaratılışın tersine çevrilmesi dikkat gerektirir.",
+      "undone": "Oluşturma işlemi geri alındı."
+    }
+  },
+  "disk-usage": {
+    "action": {
+      "open-folder": "Klasörü Aç",
+      "parent-folder": "Ana Klasör",
+      "rescan": "Yeniden tara",
+      "trash": "Çöp Kutusu’na Taşı",
+      "trash-item": "{name}'yi Çöp Kutusu’na taşı"
+    },
+    "chart": {
+      "other": "{count} diğer öğe",
+      "other-plural": "{count} diğer öğe",
+      "sunburst": "Halka Grafik",
+      "treemap": "Ağaç Haritası",
+      "unreadable": "okunamaz"
+    },
+    "error": {
+      "network-unsupported": "Ağ dosya sistemleri desteklenmez.",
+      "not-local": "Yalnızca yerel klasörler analiz edilebilir.",
+      "scan-failed": "Klasör analiz edilemiyor."
+    },
+    "progress": {
+      "detail": "{size} · {files} dosyalar · {folders} klasörler",
+      "title": "Klasör taranıyor…"
+    },
+    "status": {
+      "cancelled": "Tarama iptal edildi.",
+      "limit-reached": "Öğe sınırına ulaşıldı",
+      "skipped-mounts": "{count} bağlama atlandı",
+      "skipped-mounts-plural": "{count} bağlama atlandı",
+      "source-changed": "Tarama sırasında değiştirilen öğeler",
+      "unavailable": "{count} öğe mevcut değil",
+      "unavailable-plural": "{count} öğe mevcut değil"
+    },
+    "summary": {
+      "files": "{count} dosya",
+      "files-plural": "{count} dosya",
+      "folders": "{count} klasör",
+      "folders-plural": "{count} klasör",
+      "free-space": "{total} içinde {free} boş",
+      "selected": "Seçilen: {name} ({size})"
+    },
+    "view": {
+      "close": "Disk Kullanımını Kapat",
+      "empty": "Bu klasör boş.",
+      "size-hint": "Boyutlar, sabit bağlantıları bir kez sayarak bu dosya sistemindeki ayrılmış disk alanını gösterir.",
+      "title": "Disk Kullanımı",
+      "title-folder": "Disk Kullanımı · {folder}"
+    }
+  },
+  "errors": {
+    "file": {
+      "exists": "Bu ada sahip bir öğe zaten mevcut.",
+      "failed": "İşlem başarısız oldu.",
+      "into-itself": "Bir klasör kendi içine yerleştirilemez.",
+      "invalid-request": "İstek geçerli değil.",
+      "is-folder": "Öğe bir klasördür.",
+      "location-unavailable": "Konum kullanılamıyor.",
+      "name-too-long": "İsim çok uzun.",
+      "no-space": "Yeterli alan yok.",
+      "not-empty": "Klasör boş değil.",
+      "not-folder": "Bir klasör değil.",
+      "not-found": "Ürün artık mevcut değil.",
+      "not-mounted": "Konum bağlı değil.",
+      "not-supported": "Bu işlem burada desteklenmiyor.",
+      "parent-not-found": "Öğe veya klasörü artık mevcut değil.",
+      "path-too-long": "Ad bu klasör için çok uzun.",
+      "permission-denied": "İzin reddedildi.",
+      "read-only": "Konum salt okunurdur.",
+      "source-changed": "Öğe değişti. Tekrar deneyin.",
+      "would-merge": "Klasörlerin birleştirilmesi gerekecek."
+    },
+    "name": {
+      "dot-reserved": "İsimler olamaz. veya ..",
+      "empty": "Bir ad girin.",
+      "invalid-chars": "Adlar / veya NUL baytı içeremez.",
+      "invalid-utf8": "Geçerli bir UTF-8 adı girin."
+    }
+  },
+  "file-chooser": {
+    "button": {
+      "save": "Kaydet",
+      "select": "Seç"
+    },
+    "overwrite": {
+      "multiple": "{count} dosya zaten mevcut.",
+      "multiple-plural": "{count} dosya zaten mevcut.",
+      "single": "“{name}” zaten mevcut."
+    },
+    "title": {
+      "open-file": "Dosyayı Aç",
+      "open-files": "Dosyaları Aç",
+      "open-folder": "Klasörü Aç",
+      "save-file": "Dosyayı Kaydet",
+      "save-files": "Dosyaları Kaydet"
+    },
+    "validation": {
+      "files-only": "Yalnızca dosyalar seçilebilir.",
+      "folder-required": "Bir klasör seçin.",
+      "folders-only": "Yalnızca klasörler seçilebilir.",
+      "local-files-only": "Yalnızca yerel dosyalar seçilebilir.",
+      "local-folders-only": "Yalnızca yerel klasörler seçilebilir.",
+      "name-required": "Bir dosya adı girin.",
+      "name-slash": "Bir dosya adı “/” içeremez.",
+      "name-taken": "Başka bir ad seçin.",
+      "recent-not-file": "Bu son öğe artık bir dosyayı adlandırmıyor.",
+      "single-file": "Bir dosya seçin."
+    }
+  },
+  "jobs": {
+    "count": {
+      "cancelled": "{count} iptal edildi",
+      "cancelled-plural": "{count} iptal edildi",
+      "completed": "{count} tamamlandı",
+      "completed-in": "{count} {duration}'de tamamlandı",
+      "completed-in-plural": "{count} {duration}'de tamamlandı",
+      "completed-plural": "{count} tamamlandı",
+      "failed": "{count} başarısız oldu",
+      "failed-plural": "{count} başarısız oldu",
+      "files-estimate": "{count}+ dosya",
+      "files-estimate-plural": "{count}+ dosya",
+      "items": "{count} öğe",
+      "items-plural": "{count} öğe",
+      "skipped": "{count} atlandı",
+      "skipped-plural": "{count} atlandı"
+    },
+    "detail": {
+      "current": "Mevcut",
+      "elapsed": "Geçen",
+      "files": "Dosyalar",
+      "item": "Öğe",
+      "items-truncated": "Öğe listesi kısaltıldı.",
+      "measuring": "Ölçme",
+      "remaining": "Kalan",
+      "report-truncated": "Rapor kısaltıldı.",
+      "source-items": "Kaynak öğeleri",
+      "speed": "Hız"
+    },
+    "details": {
+      "title": "Operasyon Detayları"
+    },
+    "duration": {
+      "days-hours": "{days} g {hours} sa",
+      "hours-minutes": "{hours}sa {minutes}dk",
+      "minutes-seconds": "{minutes}dk {seconds}s",
+      "seconds": "{seconds} sn",
+      "under-second": "<1sn"
+    },
+    "history": {
+      "aliases-changed": "Dosya veya sabit bağlantı takma adları değişti. Tarih artık geçerli değil.",
+      "attribute-too-large": "Bir klasör özelliği, desteklenen geçmiş meta veri boyutunu aşıyor.",
+      "attributes-changed": "Klasör özellikleri değişti.",
+      "attributes-too-large": "Klasör nitelikleri desteklenen geçmiş meta veri boyutunu aşıyor.",
+      "copies-unverified": "Yeniden oynatılan kopyalar Geri Al için doğrulanamadı.",
+      "copy-incomplete": "Kopyalamanın tekrar oynatılması tamamlanmadı.",
+      "destination-occupied": "Geçmiş hedef adı dolu: {path}",
+      "folder-changed-updating": "İçeriği güncellenirken bir geçmiş klasörü değişti.",
+      "folder-disappeared": "Bir işlem sırasında kayıtlı bir klasör kayboldu.",
+      "hard-link-owner": "Aktarım sırasında sabit bağlantı sahipliği değişti.",
+      "inode-budget": "Yerel tarih, inode revizyon bütçesini aşıyor.",
+      "invalid-attributes": "Geçersiz klasör özellikleri.",
+      "invalid-merge": "Geçersiz birleştirilmiş klasör geçmişi.",
+      "move-conflicts": "Taşıma geçmişi klasörleri çakışma olmadan geri yüklenemedi.",
+      "move-incomplete": "Hareket tekrarı tamamlanmadı.",
+      "namespace-unavailable": "Sembolik bağlantı ad alanı kullanılamıyor.",
+      "no-inverse": "Taşınan öğeler ters geçmişi sağlayamadı.",
+      "ownership-lost": "Geri yüklenen klasör izinleri veya sahipliği korunamadı.",
+      "parent-changed": "Klasörü içeren işlem geçmişi değişti.",
+      "parent-replaced": "Klasör içeren bir işlem geçmişi değiştirildi.",
+      "provider-folder-changed": "Bir sağlayıcı geçmişi klasörü değişti.",
+      "provider-metadata-lost": "Sağlayıcı geçmişi meta verileri kullanılamıyor.",
+      "published-changed": "Yayınlanan bir klasör, yeniden adlandırma sırasında değiştirildi.",
+      "return-occupied": "Bir Taşıma geçmişi dönüş adı dolu: {path}",
+      "source-proof-lost": "Geri yüklenen bir kaynak klasör geçmiş kanıtını kaybetti.",
+      "source-replaced": "Geri yüklenen bir kaynak klasör değiştirildi.",
+      "sources-unconfirmed": "Taşınan bazı kaynakların kaldırıldığı doğrulanmadı.",
+      "special-files": "İşlem geçmişi özel dosyaları desteklemiyor.",
+      "stale": "Bu işlem geçmişi kaydı eski.",
+      "symlink-changed": "Tekrarlanan sembolik bağlantı değişti.",
+      "symlink-staging": "Sembolik bağlantı hazırlama işlemi kaldırılamadı.",
+      "too-deep": "Geçmiş yolları desteklenen yerleştirme derinliğini aşıyor.",
+      "tree-limit": "İşlem geçmişi ağaç sınırını aşıyor.",
+      "unknown-folder": "Kaydedilen bir işlem bilinmeyen bir klasörden geçiyor."
+    },
+    "hub": {
+      "cleanup-transfer": "İptal edilen aktarımı temizle",
+      "discard-undo": "Geri alma verilerini sil",
+      "removal-changed": "Kaldırma işlemine hazırlanırken dosya işlemleri değişti. Tekrar deneyin.",
+      "retained-item": "Alıkonulan öğenin incelenmesi gerekiyor",
+      "temporary-folder": "Geçici klasörün incelenmesi gerekiyor"
+    },
+    "kind": {
+      "archive": "Arşivleme işlemi",
+      "archive-drag": "Arşiv sürüklemeyi hazırlayın",
+      "batch-rename": "Toplu yeniden adlandırma",
+      "copy": "Dosyaları kopyala",
+      "create-document": "Doküman oluştur",
+      "create-file": "Dosya oluştur",
+      "create-folder": "Klasör oluştur",
+      "create-link": "Bağlantı oluştur",
+      "create-links": "Bağlantı oluştur",
+      "delete-from-trash": "Çöp Kutusu’ndan Sil",
+      "delete-permanently": "Kalıcı olarak sil",
+      "empty-trash": "Çöp Kutusunu Boşalt",
+      "extract": "Arşivleri çıkart",
+      "move": "Dosyaları taşı",
+      "move-out-trash": "Çöp Kutusu’ndan çık",
+      "move-to-trash": "Çöp Kutusu’na Taşı",
+      "permissions": "İzinleri değiştir",
+      "rename": "Öğeyi yeniden adlandır",
+      "restore": "Çöp Kutusu’ndan Geri Yükle",
+      "save-image": "Resmi kaydet"
+    },
+    "outcome": {
+      "completed": "Tamamlandı",
+      "copied": "Kopyalandı",
+      "deleted": "Silindi",
+      "deletion-unconfirmed": "Silme işlemi onaylanmadı",
+      "extracted": "Çıkarıldı",
+      "incomplete": "Eksik değişiklikler",
+      "linked": "Bağlantılı",
+      "move-unconfirmed": "Taşıma doğrulanamadı",
+      "moved": "Taşındı",
+      "not-deleted": "Silinmedi",
+      "not-moved": "Taşınmadı",
+      "not-restored": "Geri yüklenmedi",
+      "not-trashed": "Çöpe atılmadı",
+      "partial": "Kısmi",
+      "permissions-updated": "İzinler güncellendi",
+      "restore-unconfirmed": "Geri yükleme doğrulanamadı",
+      "restored": "Geri yüklendi",
+      "transferred": "Aktarıldı",
+      "trashed": "Çöp Kutusu’na gönderildi"
+    },
+    "panel": {
+      "clear": "Temizle",
+      "clear-tooltip": "Bitmiş işlemleri listeden kaldır",
+      "current-item": "Şimdi: {item}",
+      "empty": "Dosya işlemi yok",
+      "pause": "Duraklat",
+      "resume": "Devam et",
+      "retry-failed": "Başarısız Olanları Yeniden Dene",
+      "review": "İncele",
+      "title": "Dosya işlemleri",
+      "title-active": "Dosya işlemleri · {count} aktif",
+      "window-title": "Dosya İşlemleri"
+    },
+    "phase": {
+      "awaiting-confirmation": "Onay bekleniyor",
+      "awaiting-conflict": "Anlaşmazlık kararı bekleniyor",
+      "awaiting-password": "Şifre bekliyorum",
+      "checking-rename": "Yeniden adlandırma önizlemesi kontrol ediliyor…",
+      "cleaning-up": "Temizleniyor…",
+      "collecting-targets": "Hedefler toplanıyor…",
+      "compressing": "Sıkıştırılıyor…",
+      "extracting": "Çıkarılıyor…",
+      "measuring-size": "Boyut ölçülüyor…",
+      "paused": "Duraklatıldı",
+      "preparing": "Hazırlanıyor…",
+      "publishing-output": "Çıktı yayınlanıyor…",
+      "queued": "Sırada",
+      "reading-archive": "Arşiv okunuyor…",
+      "undoing-creation": "Oluşturma işlemi geri alınıyor…",
+      "writing-device": "Cihaza yazılıyor…"
+    },
+    "progress": {
+      "archives": "{done} / {count} arşiv · {summary}",
+      "archives-named": "{done} / {count} arşiv · {name} · {summary}",
+      "archives-named-plural": "{done} / {count} arşiv · {name} · {summary}",
+      "archives-plural": "{done} / {count} arşiv · {summary}",
+      "done-at-least": "{done} / en az {total}",
+      "done-total": "{done} / {total}",
+      "entries-processed": "{count} giriş · {size} işlendi",
+      "entries-processed-plural": "{count} giriş · {size} işlendi",
+      "files": "{done} / {count}{plus} dosya",
+      "files-plural": "{done} / {count}{plus} dosya",
+      "files-short": "{done}/{count}{plus} dosyalar",
+      "files-short-plural": "{done}/{count}{plus} dosyalar",
+      "items": "{done} / {count} öğe",
+      "items-plural": "{done} / {count} öğe",
+      "size-at-least": "şu ana kadar en az {size}",
+      "size-found": "{size}+ bulundu",
+      "size-transferred": "{size} aktarıldı",
+      "time-left": "Kalan süre: {time}",
+      "transferred-so-far": "{size} şu ana kadar transfer edildi",
+      "transferred-sources": "{size} aktarıldı · {done} / {count} kaynak öğe",
+      "transferred-sources-plural": "{size} aktarıldı · {done} / {count} kaynak öğe"
+    },
+    "redo": {
+      "batch-rename": "Toplu yeniden adlandırmayı yeniden yap",
+      "batch-rename-action": "Toplu Yeniden Adlandırmayı Yeniden Yap",
+      "copy": "Kopyalamayı Yeniden Yap",
+      "create-document": "Belge Oluşturmayı Yeniden Yap",
+      "create-file": "Dosya Oluşturmayı Yeniden Yap",
+      "create-folder": "Klasör Oluşturmayı Yinele",
+      "create-link": "Bağlantıyı Yeniden Oluştur",
+      "create-links": "Bağlantıları Yeniden Oluştur",
+      "move": "Taşımayı Yeniden Yap",
+      "move-to-trash": "Çöp Kutusu’na Taşımayı Yeniden Yap",
+      "rename": "Yeniden adlandırmayı yeniden yap",
+      "rename-action": "Yeniden Adlandır",
+      "save-image": "Resmi Kaydetmeyi Yeniden Yap",
+      "title": "Yeniden yap: {title}"
+    },
+    "undo": {
+      "batch-rename": "Toplu yeniden adlandırmayı geri al",
+      "batch-rename-action": "Toplu Yeniden Adlandırmayı Geri Al",
+      "copy": "Kopyalamayı Geri Al",
+      "create-document": "Belge Oluşturmayı Geri Al",
+      "create-file": "Dosya Oluşturmayı Geri Al",
+      "create-folder": "Klasör Oluşturmayı Geri Al",
+      "create-link": "Bağlantı Oluşturmayı Geri Al",
+      "create-links": "Bağlantı Oluşturmayı Geri Al",
+      "move": "Taşımayı Geri Al",
+      "move-to-trash": "Çöp Kutusu’na Taşımayı Geri Al",
+      "rename": "Yeniden adlandırmayı geri al",
+      "rename-action": "Yeniden Adlandırmayı Geri Al",
+      "save-image": "Resmi Kaydetmeyi Geri Al",
+      "title": "Geri al: {title}"
+    }
+  },
+  "launch": {
+    "chooser": {
+      "default-entry": "{name} (Varsayılan)",
+      "default-saved-changed": "Varsayılan kaydedildi, ancak öğe değişti. Tekrar seçin.",
+      "item-changed": "Öğe değişti. Tekrar seçin.",
+      "loading": "Uygulamalar yükleniyor…",
+      "no-match": "Eşleşen uygulama yok.",
+      "search-placeholder": "Uygulamaları ara…",
+      "set-default": "Bu Dosya Türü için Varsayılan Olarak Kullan",
+      "show-other": "Diğer Uygulamaları Göster",
+      "show-suggested": "Önerilen Uygulamaları Göster",
+      "title": "Birlikte Aç",
+      "title-plural": "{count} Öğeleri Şununla Aç:",
+      "too-many": "Daha fazla uygulama eşleşiyor. Aramanızı hassaslaştırın."
+    },
+    "confirm": {
+      "hint": "Bu komutu yalnızca bu başlatıcıya güveniyorsanız çalıştırın. İzin yalnızca bu lansman için geçerlidir.",
+      "launch-once": "Bir Kez Başlatın",
+      "title": "Uygulama başlatıcısı çalıştırılsın mı?"
+    },
+    "desktop-entry": {
+      "changed-reading": "Okunurken başlatıcı değişti.",
+      "command-too-long": "Başlatıcı komutu 8 KiB'yi aşıyor.",
+      "data-dir-relative": "XDG veri dizini mutlak olmalıdır.",
+      "invalid-utf8": "Başlatıcı geçerli UTF-8 metni içermelidir.",
+      "launch-failed": "Uygulama başlatılamadı.",
+      "no-exec": "Yalnızca Exec komutuna sahip uygulama başlatıcıları çalıştırılabilir.",
+      "size-invalid": "Başlatıcı boş veya 256 KiB'yi aşıyor.",
+      "terminal-ignored": "Uygulama başlatıcıları kendi terminal davranışlarını seçerler.",
+      "unavailable": "Uygulama başlatıcısı veya yürütülebilir dosyası kullanılamıyor."
+    },
+    "file": {
+      "default-change-failed": "Varsayılan uygulama değiştirilemedi.",
+      "default-not-editable": "Bu dosya türünün düzenlenebilir bir varsayılanı yoktur.",
+      "no-application": "Bu dosyayla ilişkili hiçbir uygulama yok.",
+      "open-failed": "Bu dosya açılamadı."
+    },
+    "program": {
+      "cancelled": "Lansman iptal edildi.",
+      "changed": "Program değişti. Çalıştırmadan önce tekrar seçin.",
+      "cwd-not-native": "Programları çalıştırmak yerel bir çalışma klasörü gerektirir.",
+      "invalid-request": "Geçersiz program veya çok fazla seçilmiş dosya.",
+      "not-executable": "Bu dosyayı çalıştırmadan önce Özellikler'de yürütülmesine izin verin.",
+      "not-native": "Programları çalıştırmak, Çöp Kutusu dışında yerel bir dosya gerektirir.",
+      "not-regular": "Yalnızca normal programlar ve komut dosyaları çalıştırılabilir.",
+      "not-runnable": "Bu dosya bir ELF programı veya yorumlayıcı satırı olan bir komut dosyası değildir.",
+      "start-failed": "Program başlatılamadı.",
+      "started": "Program başladı.",
+      "target-changed": "Program hedefi değişti. Çalıştırmadan önce tekrar seçin."
+    },
+    "scripts": {
+      "argument-limit": "Seçilen yollar kod bağımsız değişkeni sınırını aşıyor.",
+      "empty": "Hiçbir komut dosyası yüklü değil",
+      "folder-changed": "Komut Dosyaları klasörü değişti. Menüyü yeniden açın.",
+      "folder-not-native": "Komut Dosyaları klasörü yerel olmalıdır.",
+      "folder-unsafe": "Komut Dosyaları klasörünün size veya root'a ait olması ve başkaları tarafından yazılamaması gerekir.",
+      "limit-reached": "Komut dosyası listesi sınırına ulaşıldı",
+      "loading": "Komut dosyaları yükleniyor…",
+      "native-files-only": "Komut dosyaları şu anda Çöp Kutusu dışındaki yerel dosyaları kabul etmektedir.",
+      "open-folder": "Komut Dosyaları Klasörünü Aç"
+    },
+    "terminal": {
+      "command-too-long": "Terminal komutu en fazla 4096 bayttan oluşan bir satır olmalıdır.",
+      "exit-failed": "Terminalden başarısızlıkla çıkıldı.",
+      "folder-inaccessible": "Terminal konumu erişilebilir bir klasör değil.",
+      "folder-not-native": "Terminali Burada Aç yerel bir klasör gerektirir.",
+      "invalid-command": "Geçersiz terminal komutu: {error}",
+      "launch-failed": "Terminal başlatılamadı.",
+      "location-arg-invalid": "Başlatıcı konumu alanı ayrı bir bağımsız değişken olmalıdır.",
+      "named-not-found": "'{name}' terminali bulunamadı. Ayarlar > Genel > Terminal'i kontrol edin.",
+      "no-exec": "Terminal uygulamasının yürütülebilir bir komutu yoktur.",
+      "none-found": "Hiçbir terminal bulunamadı. Ayarlar > Genel > Terminal'de bir terminal seçin.",
+      "prepare-failed": "Terminal uygulaması hazırlanamadı.",
+      "unavailable": "Terminal mevcut değil. Ayarlar > Genel > Terminal'i kontrol edin."
+    }
+  },
+  "location": {
+    "admin": {
+      "badge": "Yönetici",
+      "invalid-uri": "Yönetici konumları, ana bilgisayar, kimlik bilgileri, sorgu veya parça olmadan admin:/// gerektirir.",
+      "tooltip": "Yönetici erişimi · Normal erişime dön"
+    },
+    "backend": {
+      "admin-unavailable": "Yönetici erişimi kullanılamıyor. GVfs yönetici arka ucunu, Polkit'i ve bir masaüstü kimlik doğrulama aracısını yükleyin veya etkinleştirin, ardından Luciole'u yeniden başlatın.",
+      "scheme-unavailable": "{scheme}:// için masaüstü desteği mevcut değil. GIO/GVfs arka uç ve oturum hizmetlerini kurun veya etkinleştirin, ardından Luciole'u yeniden başlatın."
+    },
+    "breadcrumb": {
+      "parents": "Ana klasörler"
+    },
+    "discovery": {
+      "dns-sd-unavailable": "DNS-SD keşfi kullanılamıyor: {error}",
+      "no-multicast": "Çok noktaya yayın özellikli ağ arayüzü mevcut değil."
+    },
+    "listing": {
+      "link-target-missing": "Sembolik bağlantı hedefi kullanılamıyor. Eksik olabilir veya bir bağlantı döngüsü içerebilir.",
+      "reading-metadata": "Meta veriler okunuyor…",
+      "trash-unavailable": "Çöp Kutusu’na göz atma kullanılamıyor. Masaüstü çöp kutusu hizmetine erişilemiyor.",
+      "tree-limit": "Ağaç giriş sınırına ulaşıldı. Tüm öğeleri görmek için bu klasörü açın."
+    },
+    "monitor": {
+      "network-refresh": "Bu ağ klasörünü güncellemek için yenileyin.",
+      "network-unsupported": "Ağ değişiklikleri izlenemez; güncellemek için yenileyin.",
+      "recent-unsupported": "Son değişiklikler izlenemez; güncellemek için yenileyin.",
+      "remote-unsupported": "Uzaktan değişiklik izleme henüz uygulanmamıştır.",
+      "trash-refresh": "Çöp Kutusu görünümünü güncellemek için yenileyin."
+    },
+    "mount": {
+      "cancelled": "Bağlama iptal edildi.",
+      "failed": "Konum bağlanamadı.",
+      "no-folder": "Sürücü bağlandı ancak kullanılabilir bir klasör yok.",
+      "no-local-path": "Yapılandırılmış bir bağlamanın yerel bir yola ihtiyacı vardır.",
+      "timeout": "Bağlama işleminin tamamlanması artık beklenmiyor. İşlem yine de tamamlanabilir."
+    },
+    "open": {
+      "empty-path": "Bir yol veya URI girin.",
+      "files-unsupported": "Dosyaların açılması henüz mümkün değil.",
+      "network-no-target": "Bu ağ konumunun geçerli bir hedefi yok. Yenileyin ve tekrar deneyin.",
+      "recent-not-file": "Bu son öğe artık bir dosyayı adlandırmıyor.",
+      "trashed-item": "Bu öğeyi açmadan önce geri yükleyin."
+    },
+    "search": {
+      "filter-hint": "Yalnızca geçerli klasördeki adları filtrele",
+      "filter-placeholder": "Dosyaları filtrele…",
+      "filter-tooltip": "Geçerli klasörü filtreleme: alt klasörleri aramak için tıklayın",
+      "recursive-hint": "Bu klasördeki ve tüm alt klasörlerdeki adları arayın",
+      "recursive-placeholder": "Dosyaları ara…",
+      "recursive-tooltip": "Alt klasörlerde arama: yalnızca geçerli klasörü filtrelemek için tıklayın"
+    },
+    "selection": {
+      "listing-unavailable": "Liste seçime uygun değil.",
+      "single-only": "Yalnızca bir öğe seçilebilir."
+    },
+    "suggestions": {
+      "more-hint": "Daha fazla eşleşme için ok tuşları",
+      "more-matches": "Daha fazla maç; daraltmak için yazın",
+      "unavailable": "Klasör önerileri kullanılamıyor"
+    },
+    "title": {
+      "home": "Ana Sayfa",
+      "location": "Konum",
+      "network": "Ağ",
+      "recent": "Son",
+      "trash": "Çöp Kutusu"
+    }
+  },
+  "mounts": {
+    "auth": {
+      "failed": "Kimlik doğrulama başarısız oldu.",
+      "request-failed": "Yönetici kimlik doğrulaması istenemedi.",
+      "unsupported-method": "Sağlayıcı, desteklenmeyen bir kimlik doğrulama yöntemi istedi."
+    },
+    "dialog": {
+      "connect": "Bağlan",
+      "drive-confirm-title": "Sürüş Onayı",
+      "request-expired": "Bu istek artık etkin değil.",
+      "server-confirm-title": "Sunucu Onayı",
+      "server-title": "Sunucuya Bağlan",
+      "unlock": "Kilidi aç",
+      "unlock-title": "Sürücünün Kilidini Aç"
+    },
+    "drive": {
+      "in-use": "Sürücü kullanımda.",
+      "mount": "Bağlama",
+      "not-removable": "Bu sürücü artık kaldırılamaz.",
+      "process": "süreç {pid}",
+      "unavailable": "Bu sürücü artık mevcut değil.",
+      "volume-fallback": "Hacim"
+    },
+    "field": {
+      "domain": "Etki alanı",
+      "guest": "Misafir",
+      "password": "Şifre",
+      "username": "Kullanıcı adı",
+      "username-required": "Bir kullanıcı adı girin veya misafir olarak bağlanın."
+    },
+    "removal": {
+      "releasing": "Luciole hâlâ bu sürücüdeki dosyaları yayınlıyor. Tekrar deneyin."
+    },
+    "system": {
+      "automount-unavailable": "{path}'deki sistem otomatik ayarı kullanılamıyor.",
+      "share-not-mounted": "Beklenen pay {path} seviyesinde değil."
+    }
+  },
+  "permissions": {
+    "account": {
+      "group-not-found": "Grup bulunamadı.",
+      "id-invalid": "Hesap kimliği aralık dışında.",
+      "lookup-failed": "Hesap araması başarısız oldu: {error}",
+      "lookup-size-limit": "Hesap araması boyut sınırını aştı.",
+      "missing": "Bir hesap adı veya sayısal kimlik girin.",
+      "not-found": "{role} hesap bulunamadı.",
+      "user-role": "Kullanıcı"
+    },
+    "acl": {
+      "access-empty": "Erişim ACL'si boş olamaz.",
+      "access-list": "ACL'ye erişim",
+      "account-id-invalid": "Geçersiz ACL hesap kimliği.",
+      "account-not-allowed": "Yalnızca adlandırılmış kullanıcı/grup girişleri bir hesabı kabul eder.",
+      "default-list": "Varsayılan EKL",
+      "default-policy-invalid": "Geçersiz varsayılan ACL politikası.",
+      "default-policy-required": "Varsayılan kuralları değiştirmeden önce Mevcut olanı düzenle veya Oluştur'u seçin.",
+      "duplicate-change": "Her hesap veya ACL rolü, liste başına yalnızca bir kez değiştirilebilir.",
+      "editor-entry-limit": "ACL düzenleyicisi liste başına en fazla 128 girişi destekler.",
+      "entry-limit": "ACL, editörün 128 giriş sınırını aşıyor.",
+      "entry-type-unsupported": "Desteklenmeyen ACL giriş türü.",
+      "inspect-unavailable": "ACL denetimi mevcut değil.",
+      "mask-conflict": "Maske biti değişikliklerini veya otomatik maske politikasını seçin.",
+      "mask-required": "Adlandırılmış kurallar kaldığı sürece maske kaldırılamaz.",
+      "owning-group-missing": "Sahip olan grup kuralı eksik.",
+      "patch-invalid": "Geçersiz ACL yaması veya çok fazla kural (liste başına maksimum 128).",
+      "rule-change-invalid": "Geçersiz ACL kuralı değişikliği.",
+      "structure-invalid": "Geçersiz ACL: sahip, sahip olan grup ve diğerlerini gerektirir; adlandırılmış hesapların bir maskeye ve benzersiz kimliklere ihtiyacı vardır.",
+      "tag-invalid": "Geçersiz ACL etiketi veya izinleri.",
+      "unavailable": "ACL kullanılamıyor: {error}",
+      "unsupported-target": "ACL düzenleme, aşağıdaki bağlantılar olmadan yerel normal dosya ve klasörleri destekler."
+    },
+    "acl-editor": {
+      "add-defaults": "Varsayılanları Ekle",
+      "add-defaults-tooltip": "Bu klasörün kurallarından başlayın",
+      "add-group": "Grup Ekle",
+      "add-user": "Kullanıcı Ekle",
+      "defaults-hint": "İçinde oluşturulan yeni dosya ve klasörler bu kuralları devralır. Mevcut öğeler kendilerini korur.",
+      "defaults-title": "Yeni Öğeler için Varsayılanlar",
+      "effective": "Etkili {rights}",
+      "execute": "Yürüt",
+      "group": "Grup",
+      "group-placeholder": "Grup adı veya kimliği",
+      "mask": "Maske",
+      "others": "Diğerleri",
+      "owner": "Sahip",
+      "owning-group": "Sahip Grup",
+      "read": "Oku",
+      "recalculate-mask": "Maskeyi Yeniden Hesapla",
+      "recalculate-tooltip": "Maskeyi sahip olan grubun birliğine ve adlandırılmış kurallara ayarlayın",
+      "remove-defaults": "Varsayılanları Kaldır",
+      "remove-rule": "Kuralı kaldır",
+      "rules-hint": "Kurallar daha fazla kullanıcıya ve gruba hak verir. Maske, sahip olan grubu ve adlandırılmış her kuralı kapsar; üzerindeki haklar etkin değerlerini gösterir.",
+      "rules-title": "Kurallar",
+      "saving": "Erişim kontrolü kaydediliyor…",
+      "unsaved": "Kaydedilmemiş erişim kontrolü değişiklikleri.",
+      "unsupported-target": "ACL denetimi tek bir yerel normal dosya veya klasör için kullanılabilir.",
+      "user": "Kullanıcı",
+      "user-placeholder": "Kullanıcı adı veya kimliği",
+      "write": "Yaz"
+    },
+    "acl-tag": {
+      "effective": "etkili",
+      "group": "grup",
+      "mask": "maske",
+      "none": "hiçbiri",
+      "other": "diğer",
+      "owner": "sahip",
+      "owning-group": "sahip grup",
+      "user": "kullanıcı"
+    },
+    "bulk-acl": {
+      "account-placeholder": "Ad veya sayısal kimlik",
+      "add-group": "Grup Kuralı Ekle",
+      "add-user": "Kullanıcı Kuralı Ekle",
+      "allow": "İzin vermek",
+      "defaults-hint": "Mevcut olanı düzenle, mevcut olmayan varsayılanları korur. Oluşturma, varsayılanlar olmadığında her klasörün güncellenen kurallarından başlar. Dosyalar ve mevcut alt öğeler etkilenmez.",
+      "defaults-title": "Klasörlerdeki Yeni Öğeler için Varsayılanlar",
+      "deny": "Reddet",
+      "discard-tooltip": "Bu kural değişikliğini iptal et",
+      "edit-existing": "Var Olanı Düzenle",
+      "execute": "Yürüt",
+      "group": "Grup",
+      "keep": "Tut",
+      "mask": "Maske",
+      "mask-hint": "Maskeleri koruyun; yeni gerekli olan maske, sahiplik grubu haklarıyla başlar. Yeniden hesaplama etkili erişimi genişletebilir. Kullanılmayanları kaldırma, adlandırılmış kural gerektirmez ve sahip olan grup haklarını geri yükler.",
+      "mask-rights": "Maske Hakları",
+      "others": "Diğerleri",
+      "owner": "Sahip",
+      "owning-group": "Sahip Grup",
+      "read": "Oku",
+      "recalculate": "Yeniden hesapla",
+      "remove": "Kaldır",
+      "remove-rule": "Kuralı Kaldır",
+      "remove-unused": "Kullanılmayanları Kaldır",
+      "rules-hint": "Koru seçeneği her öğenin kurallarını korur. Değişiklikler, klasör içerikleri taranmadan yalnızca seçili öğelere uygulanır.",
+      "rules-title": "Kurallar",
+      "set-bits": "Bitleri Ayarla",
+      "summary": "{readable} okunabilir ACL'ler · {editable} düzenlenebilir · {unknown} kullanılamıyor veya bilinmiyor",
+      "unsaved": "Kaydedilmemiş ACL değişiklikleri. İlgisiz kurallar korunacaktır.",
+      "user": "Kullanıcı",
+      "write": "Yaz"
+    },
+    "editor": {
+      "access-title": "Erişim",
+      "account-placeholder": "Ad veya sayısal kimlik",
+      "acl-mask-hint": "Grup modu bitleri ACL maskesini kontrol eder. Etkin hakları görmek için ACL'yi kullanın.",
+      "allow": "İzin vermek",
+      "allowed": "İzin verildi",
+      "denied": "Reddedildi",
+      "deny": "Reddet",
+      "execute": "Yürüt",
+      "gid": "GID {id}",
+      "group-execute": "Grup Yürütme",
+      "group-placeholder": "Mevcut grubu koru (değiştirilecek ad veya kimlik)",
+      "group-read": "Grup Okuması",
+      "group-write": "Grup Yazma",
+      "hard-links-hint": "Değişiklikler bu dosyaya olan tüm sabit bağlantıları etkiler.",
+      "items": "{count} öğe",
+      "items-plural": "{count} öğe",
+      "items-unknown": "{count} öğe · {unknown} bilinmiyor",
+      "items-unknown-plural": "{count} öğe · {unknown} bilinmiyor",
+      "keep": "Tut",
+      "loading": "İzinleri okuma…",
+      "mixed": "Karışık",
+      "mixed-unknown": "Karışık veya bilinmiyor",
+      "others": "Diğerleri",
+      "others-execute": "Diğerleri Yürütür",
+      "others-read": "Diğerleri Oku",
+      "others-write": "Diğerleri Yaz",
+      "owner-admin-hint": "Sahibi değiştirmek yönetici izinlerini gerektirir.",
+      "owner-execute": "Sahip Yürüt",
+      "owner-placeholder": "Mevcut sahibi koruyun (değiştirilecek ad veya kimlik)",
+      "owner-read": "Sahip Oku",
+      "owner-write": "Sahip Yazma",
+      "ownership-hint": "Sahiplik değişiklikleri, ayarlanan kullanıcı/grup kimliği bitlerini temizleyebilir.",
+      "ownership-title": "Mülkiyet",
+      "read": "Oku",
+      "recursive-hint": "Türe göre içindeki her dosya ve klasörü değiştirin.",
+      "recursive-label": "Klasör İçeriğini Ekle",
+      "saving": "Değişiklikler kaydediliyor…",
+      "setgid": "Grup Kimliğini Ayarla",
+      "setgid-hint": "Grup olarak çalıştırın; yeni öğeler klasörün grubunu devralır.",
+      "setuid": "Kullanıcı Kimliğini Ayarla",
+      "setuid-hint": "Yürütülebilir dosyalar dosyanın sahibi olarak çalışır.",
+      "special-title": "Özel İzinler",
+      "sticky": "Yapışkan Bit",
+      "sticky-hint": "İçerideki öğeleri yalnızca sahipleri silebilir veya yeniden adlandırabilir.",
+      "uid": "Kullanıcı Kimliği {id}",
+      "write": "Yaz"
+    },
+    "fd": {
+      "mount-boundary-unknown": "Dosya sistemi bağlama sınırı tanımlanamıyor."
+    },
+    "job": {
+      "acl-cancelled-early": "ACL değişiklikleri uygulanmadan önce iptal edildi.",
+      "acl-cancelled-partial": "Bazı ACL değişiklikleri uygulandıktan sonra iptal edildi. Tamamlanan değişiklikler uygulanmaya devam eder.",
+      "acl-not-retained": "Dosya sistemi istenen ACL'yi muhafaza etmedi.",
+      "acl-partial": "Bazı ACL değişiklikleri uygulandı.",
+      "acl-saved": "Erişim kontrolü kaydedildi.",
+      "acl-unavailable": "ACL düzenleme kullanılamıyor.",
+      "acl-unavailable-item": "Bu yakalanan öğe için ACL düzenlemesi kullanılamaz.",
+      "bits-invalid": "İzin bitleri aralık dışında.",
+      "cancelled-applied": "İptal edildi. Tamamlanan değişiklikler uygulanmaya devam eder.",
+      "cancelled-collecting": "Hedefler toplanırken iptal edildi. Hiçbir değişiklik yapılmaya çalışılmadı; tamamen bilinmiyor.",
+      "cancelled-partial": "İstenilen bazı değişiklikler uygulandıktan sonra iptal edildi.",
+      "changed-elsewhere": "İzinler veya sahiplik başka bir yerde değişti. Özellikleri yeniden açın.",
+      "default-acl-folders": "Varsayılan ACL'ler yalnızca klasörlere uygulanır.",
+      "group-not-member": "Talep edilen grubun üyesi olmanız gerekmektedir.",
+      "link-not-editable": "Bağlantı izinleri düzenlenemez.",
+      "no-changes": "Değişiklik yok.",
+      "not-attempted": "Hiçbir değişiklik yapılmaya çalışılmadı: {error}",
+      "not-permitted": "İzin değişikliklerine izin verilmez.",
+      "not-retained": "Dosya sistemi istenen tüm izinleri veya sahipliği elinde bulundurmuyordu.",
+      "ownership-not-permitted": "Sahiplik değişikliklerine izin verilmez.",
+      "partial": "Bazı değişiklikler uygulandı.",
+      "saved": "Değişiklikler kaydedildi."
+    },
+    "recursive": {
+      "allow": "İzin vermek",
+      "deny": "Reddet",
+      "files": "Dosyalar",
+      "folders": "Klasörler",
+      "group-execute": "Grup Yürütme",
+      "group-placeholder": "Grubu koru (değiştirilecek ad veya kimlik)",
+      "group-read": "Grup Okuması",
+      "group-write": "Grup Yazma",
+      "hint": "Koru seçeneği her öğenin değerini korur. Sembolik bağlantılar ve bağlı alt ağaçlar atlanır. Toplama işlemi 16384 öğe ve 128 klasör düzeyiyle sınırlıdır. Kaynak sınırına ulaşılırsa hiçbir değişiklik uygulanmaz.",
+      "keep": "Tut",
+      "others-execute": "Diğerleri Yürütür",
+      "others-read": "Diğerleri Oku",
+      "others-write": "Diğerleri Yaz",
+      "owner-execute": "Sahip Yürüt",
+      "owner-placeholder": "Sahibini koru (değiştirilecek ad veya kimlik)",
+      "owner-read": "Sahip Oku",
+      "owner-write": "Sahip Yazma",
+      "ownership-title": "Mülkiyet",
+      "setgid": "Grup Kimliğini Ayarla",
+      "setuid": "Kullanıcı Kimliğini Ayarla",
+      "sticky": "Yapışkan Bit"
+    },
+    "result": {
+      "cancelled": "Denenmedi; iptal edildi.",
+      "changed": "Değiştirildi",
+      "changed-elsewhere": "İzinler başka bir isimle değiştirildi.",
+      "changed-via-link": "İptal edilmeden önce seçilen başka bir sabit bağlantı aracılığıyla değiştirildi.",
+      "collection-incomplete": "Denenmedi; koleksiyon tamamlanmadı.",
+      "default-acl-absent": "Varsayılan ACL yok; korunmuş.",
+      "default-acl-folders": "Yalnızca klasörler varsayılan ACL'yi destekler.",
+      "mode-summary": "mod {mode} · sahip {owner} · grup {group}",
+      "not-attempted": "Denenmedi: {error}",
+      "partial": "Kısmen değiştirildi",
+      "partial-via-link": "İptalden önce seçilen başka bir sabit bağlantı aracılığıyla kısmen değiştirildi.",
+      "ready": "Hazır",
+      "unchanged": "değişmedi",
+      "updated-via-link": "Seçilen başka bir sabit bağlantı aracılığıyla güncellendi."
+    },
+    "results": {
+      "changed": "Değiştirildi",
+      "partial": "Kısmen değiştirildi",
+      "ready": "Hazır",
+      "title": "İzin sonuçları",
+      "truncated": "Rapor kısaltıldı. Tüm sonuçlar Özellikler'de kullanılabilir durumda kalır.",
+      "unchanged": "değişmedi"
+    },
+    "service": {
+      "link-mode-hint": "Sembolik bağlantılar mod değişikliklerini desteklemez. Sahiplik, bağlantıların kendisi için de geçerlidir.",
+      "not-editable": "{count} öğe düzenlenemez; Ayrıntılar için Sonuçlara bakın.",
+      "not-editable-plural": "{count} öğe düzenlenemez; Ayrıntılar için Sonuçlara bakın.",
+      "not-inspected": "Denetlenmedi; iptal edildi.",
+      "repeated-locations": "Seçim tekrarlanan konumlar içeriyor."
+    },
+    "summary": {
+      "cancelled": "{count} iptal edildi",
+      "changed": "{count} değiştirildi",
+      "failed": "{count} başarısız oldu",
+      "partial": "{count} kısmen değişti",
+      "skipped": "{count} atlandı",
+      "unchanged": "{count} değişmedi"
+    },
+    "target": {
+      "acl-changed": "Erişim kontrolü değiştirildi. Özellikleri yeniden açın.",
+      "acl-changed-elsewhere": "Erişim kontrolü başka bir yerde değiştirildi. Özellikleri yeniden açın.",
+      "changed-elsewhere": "İzinler veya sahiplik başka bir yerde değişti. Özellikleri yeniden açın.",
+      "item-changed": "Öğe değişti. Özellikleri yeniden açın.",
+      "item-replaced": "Öğe taşındı veya değiştirildi. Özellikleri yeniden açın.",
+      "link-not-editable": "Bağlantı izinleri düzenlenemez. Sahiplik bağlantının kendisi için geçerlidir.",
+      "no-identity": "Yakalanan öğenin sağlayıcı kimliği yoktur; düzenleme yapılamıyor.",
+      "not-native": "Çöp Kutusu dışındaki yerel öğeler için izin düzenleme olanağı mevcuttur.",
+      "not-owner": "Bu izinleri yalnızca sahibi veya yönetici değiştirebilir.",
+      "parent-changed": "İçeren bir klasör değişti. Özellikleri yeniden açın.",
+      "provider-no-identity": "Bu sağlayıcı, ele geçirilen öğenin kimliğini belirtmiyor; düzenleme yapılamıyor.",
+      "read-only": "Bu dosya sistemi salt okunurdur."
+    },
+    "walk": {
+      "automount-skipped": "Yapılandırılmış otomatik bağlama alt ağacı atlandı.",
+      "depth-limit": "Özyinelemeli iş 128 klasör düzeyini aşıyor. Daha küçük klasörleri seçin.",
+      "fd-limit": "Bu işi toplamak için yeterli dosya tanımlayıcı yok. Daha küçük klasörleri seçin.",
+      "item-limit": "Özyinelemeli iş 16384 öğeyi aşıyor. Daha küçük klasörleri seçin.",
+      "link-skipped": "Sembolik bağlantı atlandı; hedefine ulaşılamadı.",
+      "mount-boundary-unknown": "Dosya sistemi bağlama sınırı tanımlanamıyor.",
+      "mount-skipped": "Takılan alt ağaç atlandı.",
+      "not-inspected": "İncelenmeyen içerik: {error}",
+      "partly-inspected": "İçerik yalnızca kısmen incelendi: {error}",
+      "visited-skipped": "Klasör zaten ziyaret edildi; alt ağaç atlandı."
+    }
+  },
+  "preview": {
+    "error": {
+      "source-changed": "Önizlenen öğe değişti. Tekrar seçin."
+    },
+    "panel": {
+      "calculating": "Hesaplanıyor…",
+      "close": "Önizlemeyi kapat",
+      "collapse-text-preview": "Metin önizlemesini daralt",
+      "contents": "İçindekiler",
+      "empty": "Önizlemek için bir öğe seçin",
+      "expand-text-preview": "Metin önizlemesini genişlet",
+      "file-size": "Dosya Boyutu",
+      "open-with": "Şununla Aç…",
+      "partial": "Kısmi sonuç",
+      "title": "Önizleme"
+    },
+    "status": {
+      "empty": "Boş",
+      "file-changed": "Dosya değiştirildi",
+      "low-resolution": "Düşük çözünürlük",
+      "no-text": "Metin önizlemesi yok",
+      "not-utf8": "UTF-8 metni değil",
+      "read-error": "Okuma hatası",
+      "remote-file": "Uzak dosya",
+      "truncated": "Kesilmiş"
+    },
+    "tooltip": {
+      "metadata-unavailable": "Meta veriler kullanılamıyor",
+      "source-changed": "Bu öğe değişti",
+      "status": "Durum",
+      "target": "Hedef"
+    }
+  },
+  "properties": {
+    "column": {
+      "sort-name-tooltip": "Ada göre sıralayın; geri almak için tekrar tıklayın",
+      "sort-tooltip": "{column}'ye göre sırala; geri almak için tekrar tıklayın"
+    },
+    "count": {
+      "folder-replaced": "Klasör sayılmadan önce değiştirildi.",
+      "network-folder": "Ağ klasörleri sayılmaz.",
+      "not-local": "Yalnızca yerel klasörler sayılır."
+    },
+    "desktop-entry": {
+      "application": "Başvuru",
+      "description": "Açıklama",
+      "link-name": "Bağlantı adı"
+    },
+    "dialog": {
+      "acl-hint": "Daha fazla kullanıcıya ve gruba hak verin.",
+      "advanced-permissions": "Gelişmiş İzinler…",
+      "apply": "Uygula",
+      "back-permissions": "İzinlere geri dön",
+      "change-icon": "Simgeyi Değiştir…",
+      "details": "Ayrıntılar…"
+    },
+    "document": {
+      "author": "Yazar",
+      "encrypted": "Şifreli",
+      "page-size": "Sayfa boyutu",
+      "pages": "Sayfalar",
+      "pdf-version": "PDF sürümü"
+    },
+    "error": {
+      "clipboard-unavailable": "Pano kullanılamıyor.",
+      "request-busy": "Özellikler isteği hâlâ bitiyor.",
+      "source-changed": "Seçilen bir öğe değişti. Özellikleri yeniden açın.",
+      "too-many-items": "İzin düzenlemesi için en fazla 4096 öğe seçin."
+    },
+    "image": {
+      "bit-depth": "Bit derinliği",
+      "bit-depth-value": "{value}-bit",
+      "color": "Renk",
+      "compression": "Sıkıştırma",
+      "format": "Biçim",
+      "grayscale": "Gri tonlamalı",
+      "grayscale-alpha": "Gri tonlamalı + alfa",
+      "indexed": "Dizine eklendi",
+      "orientation": "Oryantasyon",
+      "pixel-size": "Piksel boyutu",
+      "rgb": "RGB",
+      "rgba": "RGBA"
+    },
+    "kind": {
+      "file": "Dosya",
+      "folder": "Klasör",
+      "link": "Bağlantı",
+      "mount": "Bağlama",
+      "shortcut": "Kısayol",
+      "special": "Özel"
+    },
+    "link": {
+      "resolved-target": "Çözülmüş Hedef",
+      "target": "Bağlantı Hedefi",
+      "target-status": "Hedef Durumu"
+    },
+    "media": {
+      "album": "Albüm",
+      "artist": "Sanatçı",
+      "audio-bitrate": "Ses bit hızı",
+      "audio-codec": "Ses codec'i",
+      "audio-depth": "Ses derinliği",
+      "bit-depth-value": "{value}-bit",
+      "bitrate": "Bit hızı",
+      "channels": "Kanallar",
+      "color-space": "Renk alanı",
+      "container": "Konteyner",
+      "date": "Tarih",
+      "duration": "Süre",
+      "fps-value": "{value} fps",
+      "frame-rate": "Kare hızı",
+      "frame-size": "Çerçeve boyutu",
+      "frames": "Çerçeveler",
+      "kbit-value": "{value} kbit/s",
+      "mbit-value": "{value} Mbit/sn",
+      "pixel-format": "Piksel formatı",
+      "rotation": "Döndürme",
+      "sample-rate": "Örnekleme oranı",
+      "title": "Başlık",
+      "track": "Parça",
+      "video-codec": "Video codec'i"
+    },
+    "orientation": {
+      "mirrored-h": "Yatay olarak yansıtılmış",
+      "mirrored-v": "Dikey olarak yansıtılmış",
+      "rotated-180": "180°",
+      "rotated-ccw": "90° saat yönünün tersine",
+      "rotated-cw": "90° saat yönünde",
+      "transposed": "aktarılmış",
+      "transverse": "Enine"
+    },
+    "progress": {
+      "applying": "Değişiklikler uygulanıyor",
+      "applying-count": "Değişiklikler uygulanıyor · {count} / {total} toplanan öğe",
+      "calculating": "Hesaplanıyor…",
+      "cancelling": "İptal ediliyor…",
+      "collecting": "Hedef toplama (toplam bilinmiyor)",
+      "collecting-count": "Hedefler toplanıyor… {count} bulundu · tamamen bilinmiyor",
+      "items-done": "{count} öğe tamamlandı",
+      "items-done-plural": "{count} tamamlanan öğeler",
+      "reading-selection": "Okuma seçimi"
+    },
+    "selection": {
+      "file-link-size": "Dosya/Bağlantı Boyutu",
+      "files": "Dosyalar",
+      "folder-contents": "Klasör İçeriği",
+      "folders": "Klasörler",
+      "inaccessible": "{count} eksik, değiştirilmiş veya erişilemeyen öğe",
+      "inaccessible-plural": "{count} eksik, değiştirilmiş veya erişilemeyen öğeler",
+      "inspected": "İncelendi",
+      "inspected-count": "{inspected} / {total} öğe",
+      "inspection-limit": "Muayene Sınırı",
+      "limit-note": "Yalnızca seçilen ilk 4096 öğe incelendi",
+      "links": "Bağlantılar",
+      "metadata-unavailable": "Meta veriler kullanılamıyor",
+      "mixed": "Karışık",
+      "not-counted": "sayılmadı",
+      "other": "Diğer",
+      "range": "{start} ila {end}",
+      "reading": "Seçilen öğeler okunuyor…",
+      "size-at-least": "En az {size}",
+      "some-unknown": "{value} (bazıları bilinmiyor)",
+      "status": "Durum",
+      "too-large": "Toplam için çok büyük",
+      "unavailable": "Kullanılamıyor",
+      "unknown-sizes": "Bilinmeyen Boyutlar"
+    },
+    "status": {
+      "deleted": "Silindi",
+      "original": "Orijinal"
+    },
+    "summary": {
+      "files": "{count} dosya",
+      "files-plural": "{count} dosya",
+      "folders": "{count} klasör",
+      "folders-plural": "{count} klasör",
+      "items": "{count} öğe",
+      "items-plural": "{count} öğe"
+    },
+    "tab": {
+      "acl": "Erişim Kontrol Listesi",
+      "general": "Genel"
+    },
+    "totals": {
+      "calculate": "Hesapla",
+      "calculate-tooltip": "Klasör içeriğini hesapla",
+      "calculated": "Hesaplanmış",
+      "calculating": "Hesaplanıyor…",
+      "files": "{count} dosya",
+      "files-plural": "{count} dosya",
+      "folders": "{count} klasör",
+      "folders-plural": "{count} klasör",
+      "hint": "Gizli öğeleri ve alt klasörleri içerir. Bağlantılar takip edilmiyor.",
+      "limit-reached": "Denetim limitine ulaşıldı; bazı içerikler sayılmadı.",
+      "links": "{count} bağlantı",
+      "links-plural": "{count} bağlantılar",
+      "non-native": "{count} yerel olmayan veya Çöp Kutusu öğeleri hesaplanamadı.",
+      "not-calculated": "Hesaplanmadı",
+      "other": "{count} diğer",
+      "other-plural": "{count} diğer",
+      "partial": "Kısmi sonuç",
+      "size-bytes": "{size} ({bytes} bayt)",
+      "size-overflow": "Boyut taşması",
+      "size-unknown": "Boyut bilinmiyor",
+      "source-changed": "Denetim sırasında değiştirilen öğeler; toplamlar eski olabilir.",
+      "stop": "Durdur",
+      "stop-tooltip": "Klasör içeriğini hesaplamayı durdurun",
+      "stopped-partial": "Durduruldu · kısmi sonuç",
+      "stopping": "Durduruluyor...",
+      "title": "İçindekiler",
+      "unreadable": "{count} okunamayan, eksik veya tekrarlanan klasörler/öğeler."
+    },
+    "value": {
+      "mixed": "Karışık",
+      "reading": "Okunuyor…",
+      "some-unknown": "{value} (bazıları bilinmiyor)"
+    }
+  },
+  "rename": {
+    "batch": {
+      "busy": "Başka bir yeniden adlandırma hâlâ bitiyor.",
+      "done": "{count} öğe yeniden adlandırıldı.",
+      "done-plural": "{count} öğe yeniden adlandırıldı.",
+      "failed": "Yeniden adlandırılamadı: {error}",
+      "job-title": "{path}'de toplu yeniden adlandırma",
+      "not-renamable": "Bu seçim şu anda yeniden adlandırılamıyor.",
+      "redo-failed": "Toplu yeniden adlandırma işlemi yinelenemedi: {error}",
+      "redone": "{count} yeniden yapılan adı yeniden adlandırın.",
+      "redone-plural": "{count} yeniden yapılan yeniden adlandırma.",
+      "undo-failed": "Toplu yeniden adlandırma işlemi geri alınamadı: {error}",
+      "undone": "{count} yeniden adlandırma işlemi geri alındı.",
+      "undone-plural": "{count} yeniden adlandırma işlemi geri alındı."
+    },
+    "column": {
+      "current-name": "Mevcut Ad",
+      "new-name": "Yeni Ad"
+    },
+    "count": {
+      "cancelled": "{count} İptal edildi",
+      "cancelled-plural": "{count} İptal edildi",
+      "failed": "{count} Başarısız",
+      "failed-plural": "{count} Başarısız",
+      "needs-attention": "{count} İlgi gerekiyor",
+      "needs-attention-plural": "{count} İlgi gerekiyor",
+      "renamed": "{count} Yeniden adlandırıldı",
+      "renamed-plural": "{count} Yeniden adlandırıldı",
+      "unchanged": "{count} Değişmedi",
+      "unchanged-plural": "{count} Değişmedi",
+      "unconfirmed": "{count} Doğrulanmadı",
+      "unconfirmed-plural": "{count} Doğrulanmadı"
+    },
+    "dialog": {
+      "attention-summary": "{count} adın dikkat edilmesi gerekiyor",
+      "attention-summary-plural": "{count} isimler dikkat gerektiriyor",
+      "change-summary": "{changes} / {count} adı değişecek",
+      "change-summary-plural": "{count} isimden {changes} değişecek",
+      "checking": "İsimler kontrol ediliyor…",
+      "confirm": "{count} Öğeyi Yeniden Adlandır",
+      "confirm-plural": "{count} Öğeleri Yeniden Adlandır",
+      "hint": "Bu öğe için yeni bir UTF-8 adı girin.",
+      "preparing": "Seçim hazırlanıyor…",
+      "progress": "Yeniden adlandırılıyor… · {completed} / {count} öğe",
+      "progress-plural": "Yeniden adlandırılıyor… · {completed} / {count} öğe"
+    },
+    "error": {
+      "busy": "Başka bir yeniden adlandırma hâlâ bitiyor.",
+      "failed": "Yeniden adlandırılamadı: {error}",
+      "item-changed": "Öğe değişti.",
+      "item-replaced": "Öğe değiştirildi veya taşındı. Yeniden Adlandır'ı yeniden açın.",
+      "item-unavailable": "Öğe kullanılamıyor. Yeniden Adlandır'ı yeniden açın.",
+      "not-renamable": "Bu öğe şu anda yeniden adlandırılamıyor.",
+      "parent-changed": "İçerdiği klasör değişti. Yeniden Adlandır'ı yeniden açın.",
+      "redo-failed": "Yeniden adlandırma işlemi tekrarlanamadı: {error}",
+      "remote-unsupported": "Uzak öğelerin yeniden adlandırılması henüz desteklenmiyor.",
+      "root": "Dosya sistemi kökü yeniden adlandırılamaz.",
+      "undo-failed": "Yeniden adlandırma işlemi geri alınamadı: {error}"
+    },
+    "heading": {
+      "add-confirm": "Ekle",
+      "add-title": "Başlık Ekle",
+      "changed": "Bu ayırıcı değişti. Bu iletişim kutusunu kapatın ve tekrar deneyin.",
+      "gone": "Bu ayırıcı artık mevcut değil.",
+      "hint": "Ayırıcı çizginin altında gösterilir. Bunu yalnızca Luciole gösteriyor.",
+      "label": "Başlık",
+      "rename-title": "Başlığı Yeniden Adlandır"
+    },
+    "history": {
+      "batch-cancelled": "Toplu yeniden adlandırma işlemi iptal edildi.",
+      "batch-item-changed": "Yeniden adlandırılan bir öğe değiştirildi. Yeniden adlandırma geçmişi artık geçerli değil.",
+      "batch-parent-changed": "İçerdiği klasör değişti. Yeniden adlandırma geçmişi artık geçerli değil.",
+      "changed-checking": "Yeniden adlandırılan bir öğe, geçmişi kontrol edilirken değiştirildi.",
+      "changed-early": "Yeniden adlandırılan öğe, geçmiş kaydedilmeden önce değiştirildi.",
+      "invalid-entry": "Geçersiz yeniden adlandırma geçmişi girişi.",
+      "invalid-name": "Geçersiz yeniden adlandırma geçmişi adı.",
+      "item-changed": "Yeniden adlandırılan öğe değişti. Yeniden adlandırma geçmişi artık geçerli değil.",
+      "item-replaced": "Yeniden adlandırılan bir öğe değiştirildi. Yeniden adlandırma geçmişi artık geçerli değil.",
+      "nothing-restorable": "Hiçbir isim geri yüklenemez.",
+      "parent-changed": "İçerdiği klasör değişti. Yeniden adlandırma geçmişi artık geçerli değil.",
+      "parent-changed-early": "İçerdiği klasör, geçmiş kaydedilmeden önce değiştirildi.",
+      "restore-failed": "Orijinal ad geri yüklenemedi: {error}",
+      "reversal-cancelled": "Yeniden adlandırma işlemi iptal edildi."
+    },
+    "icon": {
+      "place-changed": "Burası değişti. Tekrar bir simge seçin.",
+      "place-changed-retry": "Burası değişti. Tekrar bir simge seçmeyi deneyin.",
+      "save-failed": "Yer işareti simgesi kaydedilemedi. Tekrar deneyin.",
+      "title": "Yer İşareti Simgesini Seçin"
+    },
+    "mode": {
+      "find-replace": "Bul/değiştir",
+      "numbering": "Numaralandırma",
+      "pattern": "Desen"
+    },
+    "option": {
+      "digits": "Rakamlar",
+      "find": "Bul",
+      "keep-extensions": "Uzantıları Sakla",
+      "pattern-hint": "Orijinal adı için {name} ve sıra numarası için {number} kullanın. Çift diş telleri gerçek diş telleri üretir.",
+      "regex": "Normal ifade",
+      "regex-hint": "Bir ECMAScript normal ifadesi kullanın. Değiştir'de, yakalamalar için $1, $2, … kullanın.",
+      "start-at": "Başlangıç Değeri"
+    },
+    "place": {
+      "changed": "Burası değişti. Bu iletişim kutusunu kapatın ve tekrar deneyin.",
+      "gone": "Bu yer artık mevcut değil. Bu iletişim kutusunu kapatın ve tekrar deneyin.",
+      "hint": "Klasörü yeniden adlandırmadan yer etiketini değiştirir.",
+      "label-required": "Bir etiket girin.",
+      "save-failed": "Etiket kaydedilemedi. Bu iletişim kutusunu kapatın ve tekrar deneyin.",
+      "saving": "Yerler kaydediliyor. Kısa süre sonra tekrar deneyin.",
+      "title": "Yeri Yeniden Adlandır",
+      "unavailable": "Bu yer düzenlemeye uygun değil. Yerleri yeniden yükleyin ve tekrar deneyin."
+    },
+    "preview": {
+      "duplicate-name": "Yinelenen hedef adı.",
+      "find-required": "Bulmak için metni girin.",
+      "invalid-regex": "Geçersiz normal ifade: {error}",
+      "name-taken": "Seçilmemiş bir öğe zaten bu ada sahip.",
+      "name-too-long": "Oluşturulan ad çok uzun.",
+      "options-too-large": "Yeniden adlandırma seçenekleri sınırlarını aşıyor.",
+      "pattern-hint": "Desende {name}, {number}, {{ or }} kullanın.",
+      "regex-failed": "Normal ifade eşleştirmesi başarısız oldu: {error}",
+      "regex-required": "Bulmak için normal bir ifade girin.",
+      "too-long-folder": "Ad bu klasör için çok uzun."
+    },
+    "result": {
+      "needs-attention": "Dikkat edilmesi gerekiyor",
+      "renamed": "Yeniden adlandırıldı",
+      "retained-at": "{path}'de tutuldu",
+      "unchanged": "değişmedi",
+      "unconfirmed": "Onaylanmadı"
+    },
+    "service": {
+      "invalid-names": "Seçim geçersiz veya tekrarlanan adlar içeriyor.",
+      "item-changed": "Operasyon sırasında bir öğe değiştirildi.",
+      "location-unconfirmed": "Öğenin son konumu doğrulanamadı.",
+      "non-native": "Toplu yeniden adlandırma için yerel bir klasör gerekir.",
+      "not-writable": "İçerdiği klasör yazılabilir değil.",
+      "parent-changed": "İçerdiği klasör değişti. Bu iletişim kutusunu kapatın ve öğeleri tekrar seçin.",
+      "path-unavailable": "Tutulan klasörün geçerli yolu kullanılamıyor.",
+      "select-native": "Yerel bir klasör içindeki girişleri seçin.",
+      "select-one-folder": "Tanımlanan öğeleri tek bir yerel klasörden seçin.",
+      "selection-changed": "Seçilen bir öğe değiştirildi veya yeniden adlandırılamıyor. Tekrar seçin.",
+      "source-changed": "Kaynak değişti. Kapatın ve tekrar seçin.",
+      "unknown-mode": "Bilinmeyen yeniden adlandırma modu."
+    },
+    "status": {
+      "needs-attention": "Dikkat edilmesi gerekiyor",
+      "renamed": "Yeniden adlandırıldı",
+      "unchanged": "değişmedi",
+      "unconfirmed": "Onaylanmadı"
+    },
+    "toast": {
+      "redone": "Yeniden adlandırma işlemi yeniden yapıldı.",
+      "undone": "Yeniden adlandırma işlemi geri alındı."
+    }
+  },
+  "settings": {
+    "browse-archives": {
+      "hint": "Aksi takdirde Aç, varsayılan uygulamayı kullanır. Arşive Göz At, bağlam menüsünde kalır.",
+      "label": "Luciole'deki Arşivlere Göz Atın"
+    },
+    "cache-clear": {
+      "busy": "Temizleniyor…",
+      "busy-status": "Önbellek temizleniyor…",
+      "button": "Önbelleği Temizle",
+      "hint": "Küçük resimler gerektiğinde tekrar yapılır",
+      "label": "Önbelleğe Alınmış Küçük Resimler"
+    },
+    "cache-limit": {
+      "hint": "Paylaşılan önbelleği sınırlar; en eski küçük resimler ilk sırada yer alır",
+      "label": "Disk Önbellek Sınırı"
+    },
+    "card": {
+      "cache": "Önbellek",
+      "column-view": "Sütun Görünümü",
+      "column-widths": "Sütun Genişlikleri",
+      "context-menus": "Bağlam Menüleri",
+      "dates-times": "Tarihler ve Saatler",
+      "deletion-drives": "Silme ve Sürücüler",
+      "files": "Dosyalar",
+      "generation": "Nesil",
+      "opening": "Açılış",
+      "opening-typing": "Açma ve Yazma",
+      "preview": "Önizleme",
+      "sidebar": "Kenar çubuğu",
+      "sorting": "Sıralama",
+      "tabs-windows": "Sekmeler ve Pencereler",
+      "terminal": "Terminal",
+      "theme": "Tema",
+      "toolbar": "Araç Çubuğu",
+      "visible-columns": "Görünür Sütunlar",
+      "window": "Pencere"
+    },
+    "center-tabs": {
+      "hint": "Sekme çubuğunun ortasındaki sekmeleri gruplandırın",
+      "label": "Sekmeleri Ortala"
+    },
+    "click-to-edit": {
+      "hint": "İçerik kırıntıları gösterilirken, geçerli klasörü veya boş alanı düzenlemek için bir kez tıklayın",
+      "label": "Düzenlemek İçin Tek Tıklamayla Konum Çubuğu"
+    },
+    "close-buttons": {
+      "hint": "Sekmelerde, diyaloglarda, bölmelerde ve önizlemede; Kaçış hâlâ kapalı",
+      "label": "Kapatma Düğmelerini Göster"
+    },
+    "color-scheme": {
+      "dark": "Koyu",
+      "hint": "Otomatik, Noctalia'nın tema modunu takip eder",
+      "label": "Renk Şeması",
+      "light": "Açık"
+    },
+    "column-order": {
+      "hint": "Taşımak için bir sütun başlığını sürükleyin",
+      "label": "Sütun Sırası"
+    },
+    "column-width": {
+      "hint": "Tercih edilen genişlik; yeniden boyutlandırılan sütunlar kendilerine ait kalır",
+      "label": "Sütun Genişliği"
+    },
+    "column-widths": {
+      "name": "Ad (0 = otomatik)"
+    },
+    "compact-menus": {
+      "hint": "Daha kısa satırlar ve daha küçük metin",
+      "label": "Kompakt Bağlam Menüleri"
+    },
+    "confirm-deletion": {
+      "hint": "Kalıcı olarak silinmeden önce sor; kullanılamayan Çöp Kutusu ve Çöp Kutusunu Boşalt her zaman sor",
+      "label": "Kalıcı Silmeyi Onayla"
+    },
+    "confirm-removal": {
+      "hint": "Bir sürücüyü güvenli bir şekilde çıkarmadan, çıkarmadan veya bağlantısını kesmeden önce sorun",
+      "label": "Sürücüyü Kaldırmayı Onayla"
+    },
+    "corner-radius": {
+      "hint": "Her yuvarlak köşeyi ölçeklendirir",
+      "label": "Köşe Yuvarlaklığı"
+    },
+    "date-format": {
+      "friendly": "Kullanıcı Dostu",
+      "hint": "Listelerde ve ızgaralarda dosya tarihleri nasıl görünür?",
+      "iso": "ISO",
+      "label": "Tarih Formatı",
+      "relative": "Göreli"
+    },
+    "density": {
+      "comfortable": "Rahat",
+      "compact": "Kompakt",
+      "hint": "Satırların ve öğelerin aralığı",
+      "label": "Yoğunluk"
+    },
+    "dialog": {
+      "title": "Ayarlar - {page}"
+    },
+    "disk-usage-limit": {
+      "hint": "Öğeler Disk Kullanımı taramaları; daha büyük klasörler kısmi bir sonuç gösterir",
+      "label": "Disk Kullanım Sınırı"
+    },
+    "drop-action": {
+      "ask": "Ne Yapılacağını Sor",
+      "copy": "Buraya Kopyala",
+      "hint": "Değiştirici anahtar olmadan",
+      "label": "Dosyaları Bırakırken",
+      "move": "Buraya Taşı"
+    },
+    "emblems": {
+      "hint": "Bağlantılar ve salt okunur öğelerdeki rozetler",
+      "label": "Bağlantı ve Salt Okunur Amblemler"
+    },
+    "error": {
+      "save-failed": "Ayarlar kaydedilemiyor."
+    },
+    "expandable-folders": {
+      "hint": "Liste görünümünde klasörleri yerinde genişletin",
+      "label": "Genişletilebilir Klasörler"
+    },
+    "file-tooltips": {
+      "hint": "Görünümlerde dosyaların üzerine gelindiğinde ad, tür, boyut ve değiştirilme tarihi gösterilir.",
+      "label": "Dosya Araç İpuçları"
+    },
+    "folder-icon": {
+      "change-failed": "Klasör simgesi değiştirilemedi. Tekrar deneyin.",
+      "image-unaddressable": "Resim dosyasına adres açılamadı.",
+      "not-supported": "Bir klasör simgesinin ayarlanması burada desteklenmiyor.",
+      "picker-title": "Klasör Simgesini Seçin",
+      "write-failed": "Klasörün .directory dosyası yazılamadı."
+    },
+    "folder-in-title": {
+      "hint": "Görev çubukları ve pencere listeleri klasör adını gösterir",
+      "label": "Klasörü Pencere Başlığında Göster"
+    },
+    "folder-size-limit": {
+      "hint": "Klasör başına sayılan öğeler; daha büyük klasörler “≥” olarak işaretlenmiş kısmi boyutu gösterir",
+      "label": "Klasör Boyutu Sınırı"
+    },
+    "folder-sizes": {
+      "hint": "Boyut sütununda önizleme ve Özellikler; aksi takdirde Özellikler teklifleri Hesapla",
+      "label": "Klasör Boyutlarını Hesapla"
+    },
+    "folder-tree": {
+      "hint": "Klasörlere genişletilebilir bir ağaç olarak göz atın",
+      "label": "Klasör Ağacını Göster"
+    },
+    "folder-views": {
+      "hint": "Görüntüleme ve sıralama değişiklikleri yalnızca geçerli klasöre uygulanır",
+      "label": "Klasöre Göre Görüntülemeyi ve Sıralamayı Unutmayın"
+    },
+    "folders-first": {
+      "hint": "Dosyalardan önce klasörler ve onlara bağlantılar",
+      "label": "Önce Klasörler"
+    },
+    "full-path": {
+      "hint": "Konum çubuğunda düzenlenebilir bir yol kullanın",
+      "label": "Her Zaman Tam Yolu Göster"
+    },
+    "glyph-picker": {
+      "all-categories": "Tüm Kategoriler",
+      "confirm": "Simgeyi Kullan",
+      "no-selection": "Bir simge seçin",
+      "reset": "Varsayılana Sıfırla",
+      "search-placeholder": "Simgeleri ada göre arayın",
+      "title": "Simge Seç"
+    },
+    "grid-icon-size": {
+      "hint": "Izgara görünümündeki simgelerin boyutu",
+      "label": "Simge Boyutu"
+    },
+    "grouping": {
+      "hint": "Liste ve Izgaradaki bölüm başlıkları. Sıralama her grup içinde geçerlidir; klasör başına görünümler seçimi hatırlayabilir."
+    },
+    "heading-field": {
+      "control-chars": "Başlıklar kontrol karakterleri içeremez.",
+      "empty": "Bir başlık girin.",
+      "invalid-utf8": "Başlıklar geçerli UTF-8 metni olmalıdır.",
+      "too-long": "Başlıklar en fazla 256 UTF-8 bayt içerebilir."
+    },
+    "hidden-last": {
+      "hint": "Görünür olanlardan sonra gizli öğeler",
+      "label": "Gizli Son"
+    },
+    "icon-picker": {
+      "all-icons": "Tüm Simgeler",
+      "confirm": "Simgeyi Kullan",
+      "folders-only": "Yalnızca Klasörler",
+      "no-selection": "Bir simge seçin",
+      "reset": "Varsayılana Sıfırla",
+      "search-placeholder": "Simgeleri ada göre arayın",
+      "title": "Klasör Simgesini Seçin",
+      "unthemed": "Temasız"
+    },
+    "item-limit": {
+      "1-million": "1 Milyon Ürün",
+      "10-million": "10 Milyon Ürün",
+      "10-thousand": "10 Bin Adet",
+      "100-thousand": "100 Bin Adet",
+      "2-million": "2 Milyon Ürün",
+      "none": "Limit Yok"
+    },
+    "keybind": {
+      "clear-tooltip": "Kısayolu temizle",
+      "conflict": "{shortcut} zaten {command} tarafından kullanılıyor.",
+      "conflict-other-scope": "{shortcut} aynı zamanda {command} tarafından başka bir kapsamda da kullanılır.",
+      "invalid": "Bu kısayol kullanılamaz.",
+      "needs-modifier": "Yazdırılabilir tuşların Ctrl, Alt veya başka bir değiştiriciye ihtiyacı vardır.",
+      "no-modifiers": "Bu kısayol değiştiricileri kabul etmiyor.",
+      "recording-placeholder": "Tuşlara basın…",
+      "super-reserved": "Süper kısayollar besteci tarafından ayrılmıştır.",
+      "unset-placeholder": "Kısayol ekle"
+    },
+    "keybind-scope": {
+      "controls": "Kontroller",
+      "file-browser": "Dosya Tarayıcı"
+    },
+    "label-field": {
+      "control-chars": "Etiketler kontrol karakterleri içeremez.",
+      "empty": "Bir etiket girin.",
+      "invalid-utf8": "Etiketler geçerli UTF-8 metni olmalıdır.",
+      "too-long": "Etiketler en fazla 256 UTF-8 bayt içerebilir."
+    },
+    "long-filenames": {
+      "end": "Sonunda Kısalt",
+      "hint": "Izgara görünümü adları önce iki satıra kaydırır",
+      "label": "Uzun Dosya Adları",
+      "middle": "Orta Kısmı Kısaltın"
+    },
+    "menu-icons": {
+      "hint": "Her satırın başlangıcındaki eylem simgeleri",
+      "label": "Bağlam Menülerindeki Simgeler"
+    },
+    "modified-caption": {
+      "hint": "Her dosya değiştiğinde adının altında",
+      "label": "Değiştirilen Tarih Başlığı"
+    },
+    "new-folder-button": {
+      "hint": "Dosya seçiciler her zaman bunu gösterir",
+      "label": "Yeni Klasör Düğmesi"
+    },
+    "opacity": {
+      "hint": "Menüler ve diyaloglar opak kalıyor",
+      "label": "Arka Plan Opaklığı"
+    },
+    "open-items": {
+      "double-click": "Çift Tıklama",
+      "hint": "Bir tıklama dosya ve klasörleri nasıl açar?",
+      "label": "Öğeleri Aç",
+      "single-click": "Tek Tıklama"
+    },
+    "operations-button": {
+      "hint": "Ana menü hala Dosya İşlemlerini açıyor",
+      "label": "Dosya İşlemleri Düğmesi",
+      "while-busy": "Meşgulken"
+    },
+    "option": {
+      "always": "Her zaman",
+      "automatic": "Otomatik",
+      "never": "Asla"
+    },
+    "order": {
+      "custom": "Özel",
+      "default": "Varsayılan"
+    },
+    "parent-button": {
+      "hint": "Ekmek kırıntıları hala yükseliyor",
+      "label": "Ana Klasör Düğmesi"
+    },
+    "picker-icon-size": {
+      "hint": "Tarayıcının simge boyutundan ayrı tutulur",
+      "label": "Izgara Simge Boyutu"
+    },
+    "picker-sort": {
+      "hint": "Tarayıcının sıralamasından ayrı tutuldu"
+    },
+    "preview-width": {
+      "hint": "Yan önizlemenin genişliği",
+      "label": "Önizleme Genişliği"
+    },
+    "reduce-animations": {
+      "hint": "Geçişleri atla, düzgün kaydırma ve çekmece slaytları",
+      "label": "Animasyonları Azaltın"
+    },
+    "remember-recent": {
+      "hint": "Burada açılan veya seçilen dosyaları en son paylaşılanlar listesine ekleyin",
+      "label": "Açılan Dosyaları Hatırla"
+    },
+    "reset": {
+      "confirm": "Sıfırlamayı Onayla",
+      "label": "Tüm Ayarları Sıfırla"
+    },
+    "restore-tabs": {
+      "hint": "Bir sonraki yeni pencerede bunları bir kez yeniden açar",
+      "label": "Son Kapatılan Penceredeki Sekmeleri Geri Yükle"
+    },
+    "search": {
+      "no-results": "Aramanızla eşleşen ayar yok.",
+      "placeholder": "Arama ayarları",
+      "title": "Ayarlar - Arama"
+    },
+    "search-field": {
+      "hint": "Arama yaparken veya filtrelerken hâlâ görünüyor",
+      "label": "Arama Alanı"
+    },
+    "section": {
+      "appearance": "Görünüm",
+      "file-picker": "Dosya Seçici",
+      "general": "Genel",
+      "keybinds": "Tuş Atamaları",
+      "list-columns": "Sütunları Listele",
+      "thumbnails": "Küçük resimler",
+      "views": "Görünümler"
+    },
+    "selection-gutters": {
+      "hint": "Bitişik seçilen döşemeler arasındaki görünür boşlukları koruyun",
+      "label": "Seçim Alanları"
+    },
+    "show-backups": {
+      "hint": "Adları ~ ile biten dosyalar",
+      "label": "Yedekleme Dosyalarını Göster (*~)"
+    },
+    "show-delete": {
+      "hint": "Bu eylemi Çöp Kutusu’na Taşı'nın kullanılabildiği yerlerde de göster",
+      "label": "Bağlam Menülerinde Kalıcı Olarak Silmeyi Göster"
+    },
+    "show-drives": {
+      "hint": "Sürücüler, çıkarılabilir cihazlar ve ağ paylaşımları",
+      "label": "Sürücüleri Göster"
+    },
+    "show-hidden": {
+      "hint": "Nokta ile başlayan isimler",
+      "label": "Gizli Dosyaları Göster",
+      "picker-hint": "Dosya seçici pencerelerinde noktayla başlayan adlar"
+    },
+    "show-network": {
+      "hint": "Ağ konumlarına göz atmak için bir giriş",
+      "label": "Ağı Göster"
+    },
+    "show-parents": {
+      "hint": "Sütun görünümüne girerken ana klasörleri dahil et",
+      "label": "Ana Klasörleri Göster"
+    },
+    "show-preview": {
+      "hint": "Alan izin verdiğinde seçimin yan önizlemesi",
+      "label": "Önizlemeyi Göster",
+      "picker-hint": "Dosya seçici pencerelerinde yan önizleme"
+    },
+    "show-recent": {
+      "hint": "Herhangi bir uygulamada en son kullandığınız dosyalar",
+      "label": "Son Kullanılanları Göster"
+    },
+    "show-sidebar": {
+      "hint": "Geniş pencerelere yerleştirilmiş; dar pencereler çekmece kullanır",
+      "label": "Kenar Çubuğunu Göster"
+    },
+    "sidebar-button": {
+      "hint": "Ana menü hala kenar çubuğunu değiştiriyor",
+      "label": "Kenar Çubuğu Düğmesi"
+    },
+    "sidebar-width": {
+      "hint": "Yerleştirilmiş kenar çubuğunun genişliği",
+      "label": "Kenar Çubuğu Genişliği"
+    },
+    "single-window": {
+      "hint": "Öğeleri Başlatma ve Gösterme, mevcut penceredeki sekmeleri açma isteklerini başlatır; Yeni Pencere yeni bir sekme haline gelir",
+      "label": "Tek Pencere"
+    },
+    "size-caption": {
+      "hint": "Her dosyanın boyutu adının altındadır",
+      "label": "Dosya Boyutu Başlığı"
+    },
+    "sort-button": {
+      "hint": "Ana menü hala sıralanıyor",
+      "label": "Sırala Düğmesi"
+    },
+    "sort-by": {
+      "hint": "Liste başlıkları ayrıca sütunlarına göre sıralanır",
+      "label": "Sırala"
+    },
+    "sort-descending": {
+      "hint": "Yükselmek yerine alçalmak",
+      "label": "Ters Sıralama"
+    },
+    "start-folder": {
+      "hint": "Uygulama hiçbir klasör önermediğinde",
+      "home": "Ana Sayfa",
+      "label": "Klasörü Başlat",
+      "last-used": "Son Kullanılan Klasör"
+    },
+    "status-bar": {
+      "hint": "Boştayken bile öğe sayısı ve boş alan",
+      "label": "Her Zaman Durum Çubuğunu Göster"
+    },
+    "switch-new-tab": {
+      "hint": "Aksi halde mevcut sekmeye göz atmaya devam edin",
+      "label": "Yeni Klasör Sekmelerine Geç"
+    },
+    "system-decorations": {
+      "hint": "Bestecinin pencere çerçevesini çizmesine izin verin",
+      "label": "Sistem Başlık Çubuğunu ve Kenarlıklarını Kullan"
+    },
+    "tab-bar": {
+      "hint": "Tek bir sekmeyle bile",
+      "label": "Her Zaman Sekme Çubuğunu Göster"
+    },
+    "tabs-per-pane": {
+      "hint": "Her bölmeye ayrı sekmeler verin. Tek tek sekmeleri bölmek için bu seçeneği kapatın.",
+      "label": "Bölme Başına Sekmeler"
+    },
+    "terminal-command": {
+      "hint": "Örneğin: ayak veya kedi. $TERMINAL'i ve ardından otomatik bulmayı kullanmak için boş bırakın.",
+      "label": "Terminal Komutu"
+    },
+    "thumbnail-checkerboard": {
+      "hint": "Küçük resimlerin şeffaf alanlarının arkasında bir dama tahtası gösterin",
+      "label": "Şeffaflık Dama Tahtası"
+    },
+    "thumbnail-size-limit": {
+      "hint": "Daha büyük dosyalar küçük resim görmez; video ve ses sınırlı değildir",
+      "label": "Küçük Resim Kaynağı Boyutu Sınırı"
+    },
+    "thumbnails": {
+      "all-locations": "Tüm Konumlar",
+      "hint": "Tüm konumlar, eklenen paylaşımlarda küçük resimler oluşturabilir. Bağlanmamış konumlar önbelleğe alınmış küçük resimleri kullanır.",
+      "label": "Küçük Resimleri Göster",
+      "local-files": "Yerel Dosyalar"
+    },
+    "time-format": {
+      "12-hour": "12 Saatlik",
+      "24-hour": "24 Saat",
+      "hint": "Dosya zaman damgaları için 12 saatlik veya 24 saatlik biçim",
+      "label": "Saat Formatı"
+    },
+    "toolbar-order": {
+      "hint": "Taşımak için bir araç çubuğu düğmesini sağ tıklayın",
+      "label": "Düğme Sırası"
+    },
+    "type-caption": {
+      "hint": "Her dosyanın türü adının altındadır",
+      "label": "Dosya Türü Başlığı"
+    },
+    "typing-mode": {
+      "filter": "Geçerli Klasörü Filtrele",
+      "hint": "Bir klasöre yazmak ne işe yarar?",
+      "label": "Yazarken",
+      "search": "Alt Klasörlerde Ara",
+      "select": "İsimleri Seçin"
+    },
+    "view-mode": {
+      "columns": "Sütunlar",
+      "grid": "Izgara",
+      "hint": "Klasörlere göz atma düzeni",
+      "label": "Görünüm",
+      "list": "Liste",
+      "picker-hint": "Tarayıcının görünümünden ayrı tutuldu"
+    },
+    "view-switch": {
+      "hint": "Ana menü hala görünümleri değiştiriyor",
+      "label": "Görünüm Değiştirici"
+    }
+  },
+  "shortcuts": {
+    "command": {
+      "administrator-access": "Yönetici Erişimi",
+      "clear-selection": "Seçimi Temizle",
+      "close-pane": "Bölmeyi Kapat",
+      "close-tab": "Sekmeyi Kapat",
+      "close-window": "Pencereyi Kapat",
+      "column-view": "Sütun Görünümü",
+      "context-menu": "Bağlam Menüsü",
+      "copy": "Kopyala",
+      "copy-path": "Yolu Kopyala",
+      "copy-uri": "URI'yi kopyala",
+      "create-file": "Dosya Oluştur",
+      "create-folder": "Klasör Oluştur",
+      "cut": "Kes",
+      "delete-permanently": "Kalıcı Olarak Sil",
+      "duplicate-tab": "Sekmeyi Kopyala",
+      "edit-location": "Konumu Düzenle",
+      "focus-next": "Sonraki Odaklanın",
+      "focus-previous": "Önceki Odaklan",
+      "fullscreen": "Tam ekran",
+      "grid-view": "Izgara Görünümü",
+      "home-folder": "Ev Klasörü",
+      "invert-selection": "Seçimi Ters Çevir",
+      "keyboard-shortcuts": "Klavye Kısayolları",
+      "list-view": "Liste Görünümü",
+      "move-down": "Aşağı Taşı",
+      "move-first": "Birinciye Taşı",
+      "move-last": "Sonuncuya Taşı",
+      "move-left": "Sola Taşı",
+      "move-right": "Sağa Taşı",
+      "move-to-trash": "Çöp Kutusu’na Taşı",
+      "move-up": "Yukarı Taşı",
+      "new-tab": "Yeni Sekme",
+      "new-window": "Yeni Pencere",
+      "next-tab": "Sonraki Sekme",
+      "open-background-tab": "Arka Planda Yeni Sekmede Aç",
+      "open-new-tab": "Yeni Sekmede Aç",
+      "open-new-window": "Yeni Pencerede Aç",
+      "open-other-pane": "Diğer Bölmede Aç",
+      "open-terminal": "Terminali Aç",
+      "page-down": "Bir Sayfa Aşağı Taşı",
+      "page-up": "Bir Sayfa Yukarı Git",
+      "parent-folder": "Ana Klasör",
+      "paste": "Yapıştır",
+      "previous-tab": "Önceki Sekme",
+      "quick-preview": "Hızlı Önizleme",
+      "quit": "Çık",
+      "refresh": "Yenile",
+      "reopen-closed-tab": "Kapatılan Sekmeyi Yeniden Aç",
+      "reset-zoom": "Yakınlaştırmayı Sıfırla",
+      "search": "Ara",
+      "select-all": "Tümünü Seç",
+      "select-last-tab": "Son Sekmeyi Seç",
+      "select-pattern": "Desen Seçin",
+      "select-tab-1": "Sekme 1'i seçin",
+      "select-tab-2": "Sekme 2'yi seçin",
+      "select-tab-3": "Sekme 3'ü seçin",
+      "select-tab-4": "Sekme 4'ü seçin",
+      "select-tab-5": "Sekme 5'i seçin",
+      "select-tab-6": "Sekme 6'yı seçin",
+      "select-tab-7": "Sekme 7'yi seçin",
+      "select-tab-8": "Sekme 8'i seçin",
+      "show-hidden": "Gizliyi Göster",
+      "split-view": "Bölünmüş Görünüm",
+      "switch-area": "Alanı Değiştir",
+      "toggle-preview": "Önizlemeyi Değiştir",
+      "toggle-selection": "Seçimi Değiştir",
+      "toggle-sidebar": "Kenar Çubuğunu Değiştir",
+      "up": "Yukarı",
+      "validate": "Doğrula",
+      "zoom-in": "Yakınlaştır",
+      "zoom-out": "Uzaklaştır"
+    },
+    "dialog": {
+      "title": "Klavye Kısayolları"
+    },
+    "key": {
+      "backspace": "Geri tuşu",
+      "enter": "Enter",
+      "numpad-enter": "Sayısal Tuş Takımı Girişi",
+      "page-down": "Sayfa Aşağı",
+      "page-up": "Sayfa Yukarı",
+      "space": "Boşluk",
+      "tab": "Sekme"
+    },
+    "keys": {
+      "ctrl-arrows": "Ctrl+Ok tuşları",
+      "shift-arrows": "Shift+Ok tuşları"
+    },
+    "row": {
+      "clear-selection": "Seçimi temizle",
+      "close-tab-pane": "Sekmeyi kapat / odaklı bölünmüş bölmeyi kapat",
+      "cycle-controls": "Sonraki / önceki kontrol",
+      "cycle-pages": "Önceki / sonraki sayfa",
+      "cycle-tabs": "Sonraki / önceki sekme",
+      "duplicate-reopen-tab": "Sekmeyi kopyala / kapatılan sekmeyi yeniden aç",
+      "enter-folder": "Klasöre girin (Liste, Sütunlar)",
+      "extend-selection": "Seçimi genişlet",
+      "first-last-item": "İlk / son öğe",
+      "full-screen": "Tam ekran",
+      "go-to-tab": "Sekmeye git (9: son)",
+      "icon-size": "Simge boyutu",
+      "item-menu": "Öğe menüsü",
+      "move-cursor": "İmleci hareket ettir",
+      "move-cursor-only": "İmleci seçim yapmadan hareket ettirin",
+      "new-tab": "Yeni sekme",
+      "new-tab-window": "Yeni sekme / yeni pencere",
+      "open-new-tab": "Klasörü yeni bir sekmede aç",
+      "open-new-window": "Klasörü yeni bir pencerede aç",
+      "open-other-pane": "Klasörü diğer bölmede aç",
+      "open-tab-opposite": "Klasörü odak tercihinin tersi yönde yeni bir sekmede açın",
+      "parent-folder": "Ana klasör",
+      "parent-folder-views": "Ana klasör (Liste, Sütunlar)",
+      "quit-close": "Pencereden çık / kapat",
+      "return-to-list": "Dosya listesine dön",
+      "search-files": "Dosyaları arayın",
+      "split-switch-pane": "Bölme / bölme bölmesini değiştir",
+      "toggle-item": "İmlecin altındaki öğeyi seçin veya seçimini kaldırın"
+    },
+    "section": {
+      "commands": "Komutlar",
+      "files": "Dosyalar ve Klasörler",
+      "tabs-windows": "Sekmeler ve Pencereler"
+    }
+  },
+  "sidebar": {
+    "bookmarks": {
+      "changed-externally": "Paylaşılan yer imleri başka bir uygulamada değiştirildi; yeniden denemeden önce yeniden yükleyin.",
+      "changed-while-reading": "Paylaşılan yer imleri okurken değişti; tekrar dene.",
+      "count-limit": "En fazla 256 yer imi desteklenir.",
+      "default-label": "Klasör",
+      "invalid-entry": "Geçersiz yer imi etiketi, yinelenen konum veya güvenli olmayan şekilde depolanan URI.",
+      "not-loaded": "Paylaşılan yer imlerini düzenlemeden önce yükleyin.",
+      "not-regular-file": "Paylaşılan yer işaretleri normal bir metin dosyası olmalıdır.",
+      "open-failed": "Paylaşılan yer işaretleri açılamıyor.",
+      "read-failed": "Paylaşılan yer işaretleri okunamıyor.",
+      "relative-path": "Beklenen mutlak yer imi yolları.",
+      "size-limit": "Paylaşılan yer imleri 256 KiB sınırını aşıyor."
+    },
+    "drive": {
+      "eject": "Çıkar",
+      "not-mounted": "Bağlı değil",
+      "safely-remove": "Güvenle Kaldır",
+      "unmount": "Bağlamayı Kaldır",
+      "usage": "{free} ücretsiz {size} (%{percent} kullanıldı)"
+    },
+    "drive-removal": {
+      "cancelled": "Sürücünün kaldırılması iptal edildi.",
+      "confirm-hint": "Bu sürücüdeki dosyalar artık kullanılamayacak.",
+      "confirm-title": "{action} “{name}”?",
+      "drive-changed": "Bu sürücü değişti veya artık mevcut değil. Tekrar deneyin.",
+      "names-list": "{names} ve {last}",
+      "not-removable": "Bu sürücü artık kaldırılamaz."
+    },
+    "eject": {
+      "failed": "Sürücü çıkarılamadı: {error}",
+      "files-open": "Sürücü çıkarılamadı: içindeki dosyalar hâlâ açık.",
+      "in-use": "Sürücü çıkarılamadı: {users} tarafından kullanılıyor."
+    },
+    "mount": {
+      "failed": "Sürücü bağlanamadı: {error}",
+      "open-action": "Bağla ve Aç"
+    },
+    "pins": {
+      "reload-needed": "Geçerli pinleri düzenlemeden önce yeniden yükleyin.",
+      "saving": "Pinler kaydediliyor. Kısa süre sonra tekrar deneyin."
+    },
+    "place": {
+      "desktop": "Masaüstü",
+      "documents": "Belgeler",
+      "downloads": "İndirilenler",
+      "folder": "Klasör",
+      "home": "Ana Sayfa",
+      "music": "Müzik",
+      "pictures": "Resimler",
+      "projects": "Projeler",
+      "public": "Herkese Açık",
+      "templates": "Şablonlar",
+      "trash": "Çöp Kutusu",
+      "videos": "Videolar"
+    },
+    "places": {
+      "changed-externally": "Başka bir uygulamada değiştirilen yerler; güncellenen listeyi inceleyin ve yeniden deneyin.",
+      "item-tooltip": "Taşımak için sürükleyin veya seçenekler için sağ tıklayın",
+      "recent": "Son",
+      "row-limit": "Yerler en fazla 268 satırı destekler; Daha fazlasını eklemeden önce bazı yer işaretlerini kaldırın."
+    },
+    "recent": {
+      "clear-action": "Temizle",
+      "clear-hint": "Her uygulamanın son kullanılan dosyalar listesi temizlenir. Dosyaların kendisi kalır.",
+      "clear-title": "Son Kullanılanlar Temizlensin mi?",
+      "read-failed": "Son dosyalar listesi okunamadı: {error}",
+      "save-failed": "Son dosyalar listesi kaydedilemedi: {error}",
+      "write-failed": "Son dosyalar listesi yazılamadı: {error}"
+    },
+    "resize": {
+      "tooltip": "Yerleri Yeniden Boyutlandır; Sol/Sağ ayarlar, Ana sayfa sıfırlanır"
+    },
+    "safe-remove": {
+      "failed": "Sürücü güvenli bir şekilde kaldırılamadı: {error}",
+      "files-open": "Sürücü güvenli bir şekilde kaldırılamadı: içindeki dosyalar hâlâ açık.",
+      "in-use": "Sürücü güvenli bir şekilde kaldırılamadı: {users} tarafından kullanılıyor."
+    },
+    "section": {
+      "drives": "Sürücüler",
+      "network": "Ağ",
+      "places": "Yerler",
+      "remote": "Uzaktan",
+      "removable": "Çıkarılabilir"
+    },
+    "toggle": {
+      "hide": "Kenar çubuğunu gizle",
+      "show": "Kenar çubuğunu göster"
+    },
+    "tree": {
+      "cycle-blocked": "Klasör döngüsü engellendi",
+      "empty": "Boş",
+      "folders": "Klasörler",
+      "limit-reached": "Ağaç sınırına ulaşıldı. Devam etmek için bu klasörü açın.",
+      "loading": "Yükleniyor…",
+      "network": "Ağ",
+      "recent": "Son"
+    },
+    "unmount": {
+      "failed": "Sürücünün bağlantısı kesilemedi: {error}",
+      "files-open": "Sürücünün bağlantısı kaldırılamadı: üzerindeki dosyalar hâlâ açık.",
+      "in-use": "Sürücünün bağlantısı kaldırılamadı: {users} tarafından kullanılıyor."
+    }
+  },
+  "status-bar": {
+    "count": {
+      "hidden": "{count} gizli",
+      "items": "{count} öğe",
+      "items-plural": "{count} öğe",
+      "selected": "{count} seçildi"
+    },
+    "device": {
+      "locked": "Cihaz kilitlendi veya aktarım devre dışı bırakıldı",
+      "unlock-hint": "Telefonunuzun kilidini açın ve USB ayarlarında “Dosya aktarımı” (MTP) seçeneğini seçin."
+    },
+    "disk": {
+      "free": "{size} boş"
+    },
+    "error": {
+      "pins-update": "Pinler güncellenemedi: {error}",
+      "session-save": "Oturum kaydedilemedi: {error}"
+    },
+    "folder": {
+      "empty": "Bu klasör boş",
+      "hidden-hint": "Gizli ve yedek dosyalar gösterilmez.",
+      "loading": "Klasör yükleniyor…",
+      "loading-stopped": "Yükleme durduruldu.",
+      "no-visible": "Görünür öğe yok",
+      "open-failed": "Bu klasör açılamadı",
+      "refresh-hint": "Güncellemek için yenileyin",
+      "trash-empty": "Çöp Kutusu boş"
+    },
+    "network": {
+      "finding": "Ağ konumları bulunuyor…",
+      "manual-hint": "Konum çubuğuna bir sunucu adresi girerek hâlâ bağlanabilirsiniz.",
+      "none-found": "Ağ konumu bulunamadı",
+      "unavailable": "Ağda gezinme kullanılamıyor"
+    },
+    "search": {
+      "in-progress": "Aranıyor…",
+      "no-match": "“{query}” ile eşleşen dosya veya klasör yok.",
+      "no-results": "Sonuç yok",
+      "results": "{count} sonuç",
+      "results-plural": "{count} sonuç",
+      "stopped": "Arama durduruldu",
+      "unsearched": "{count} klasörü aranamadı",
+      "unsearched-plural": "{count} klasör aranamadı"
+    },
+    "size": {
+      "at-least": "en az {size}",
+      "at-least-files": "dosyalarda en az {size}",
+      "exceeds-limit": "dosya boyutu sınırı aşıyor",
+      "in-files": "{size} dosyalarda",
+      "reading": "dosya boyutları okunuyor…",
+      "unknown": "dosya boyutu bilinmiyor"
+    },
+    "typeahead": {
+      "select": "Seçin: {text}"
+    }
+  },
+  "transfer": {
+    "busy": {
+      "creation": "Bir yaratım daha tamamlanmak üzere.",
+      "extraction": "Başka bir çıkarma isteği hâlâ bitiyor.",
+      "transfer": "Başka bir dosya aktarımı hâlâ bitiyor."
+    },
+    "clipboard": {
+      "duplicate-sources": "Dosya yükü yinelenen kaynaklar içeriyor.",
+      "invalid-action": "Geçersiz dosya panosu eylemi.",
+      "invalid-data": "Geçersiz veya büyük boyutlu dosya panosu verileri.",
+      "invalid-uri": "Pano verilerinde geçersiz dosya URI'si.",
+      "no-uris": "Pano hiçbir dosya URI'si içermiyor.",
+      "not-representable": "Seçim, dosya URI'leri olarak temsil edilemez.",
+      "selection-count": "Bir ila 4096 öğe arasında seçim yapın.",
+      "selection-too-large": "Dosya seçimi pano sınırını aşıyor.",
+      "too-many-files": "Pano verilerinde çok fazla dosya var.",
+      "unescaped-uri": "Dosya URI'leri boşluklardan ve kontrol karakterlerinden kaçmalıdır.",
+      "unsupported-format": "Desteklenmeyen dosya panosu biçimi."
+    },
+    "conflict": {
+      "apply-all": "Bu işte bu türden kalan çakışmalara uygula",
+      "apply-all-folders": "Bu işte kalan klasör çakışmalarına uygula",
+      "destination-gone": "Hedef kullanılamıyor. Bu iletişim kutusunu kapatın ve tekrar deneyin.",
+      "existing-label": "Mevcut",
+      "incoming-label": "Gelen",
+      "keep-both": "İkisini de Koru",
+      "kind-file": "Dosya",
+      "kind-folder": "Klasör",
+      "kind-item": "Öğe",
+      "merge": "Birleştir",
+      "merge-hint": "Birleştirme mevcut içerikleri tutar ve çatışan alt öğeler hakkında sorular sorar. Değiştir mevcut klasörün tamamını kaldırır.",
+      "mtime-unknown": "Değişiklik zamanı bilinmiyor",
+      "replace": "Mevcut öğeyi değiştir",
+      "replace-folder-hint": "Değiştir mevcut klasörü ve içeriğini kaldırır.",
+      "replace-permanent": "Değiştirme kalıcıdır. Geri alma işlemi mevcut öğeyi geri yükleyemez.",
+      "replace-unavailable": "Klasör değiştirme kullanılamıyor. Her ikisini de saklayın veya bu öğeyi atlayın.",
+      "replace-unavailable-short": "Klasör değiştirme kullanılamıyor; ikisini birden tutun veya atlayın.",
+      "skip": "Atla",
+      "title": "Öğe Zaten Mevcut"
+    },
+    "copied-move": {
+      "cancelled": "Taşıma işlemini geri alma iptal edildi.",
+      "in-use": "Başka bir geri dönüş, bu Taşıma geçmişini kullanmaktır.",
+      "incomplete": "Hareketin geri alınması tamamlanmadı.",
+      "inspect-both": "Kaynağı {source} ve hedefi {destination} inceleyin",
+      "inspect-retained": "Tutulan öğeyi inceleyin: {path}",
+      "inspect-staging": "Kaynak geri yüklendi; özel hazırlama klasörünü inceleyin.",
+      "metadata-lost": "Orijinal dosya sistemi kopyalanan bazı meta verileri koruyamaz.",
+      "mixed-no-proof": "Bu karışık Taşıma hedefi bağımlılığının hiçbir kanıtı yoktur.",
+      "mixed-roots-overlap": "Karışık Taşıma geçmişi, bağımsız seçilmiş kökler gerektirir.",
+      "name-occupied": "Kopyalanan bir Taşıma dönüş adı kullanılıyor.",
+      "no-retention-root": "Bağımlı Taşıma geçmişinde saklama kökü yoktur.",
+      "parent-changed": "Kopyalanan bir Taşıma içeren klasör değişti.",
+      "proof-incomplete": "Kopyalanan Taşıma kanıtı eksik.",
+      "publish-incomplete": "Kopyalanan Taşıma yayını eksik.",
+      "retained-parent-changed": "Tutulan, kopyalanan bir Üst öğeyi taşı değişti.",
+      "retention-mount": "Bağımlı Taşıma geçmişi, ortak bir saklama bağlantısı gerektirir.",
+      "retention-nested": "Taşımayı alıkoyma, taşınan bir ata içinde seyahat edemez.",
+      "roots-overlap": "Kopyalanan Taşıma geçmişi, bağımsız kaynak ve hedef kökleri gerektirir.",
+      "source-proof-incomplete": "Geri yüklenen taşıma kaynağına ilişkin doğrulama eksik.",
+      "source-unverified": "Geri yüklenen Taşıma kaynakları doğrulanamadı.",
+      "stale": "Kopyalanan Taşıma geçmişi eski.",
+      "stopped-early": "Kopyalanan öğelerden önce geri alma işlemi durduruldu.",
+      "unavailable-incomplete": "Eksik geri alma işleminden sonra taşıma geçmişi kullanılamaz.",
+      "unconfirmed": "Hedefin tersine çevrilmesi doğrulanamadı."
+    },
+    "copy": {
+      "ancestry-too-deep": "Klasör kökeni çok derin.",
+      "cancelled": "Aktarım iptal edildi.",
+      "clean-temp-folder": "Geçici klasör temizlenemedi",
+      "clean-temp-item": "Geçici öğe temizlenemedi",
+      "clone-failed": "Kaynak klonlanamadı",
+      "close-failed": "Kopyalanan dosya kapatılamadı",
+      "copy-failed": "Kaynak kopyalanamadı",
+      "crosses-mount": "Bir bağlama sınırının ötesindeki öğeler kaldırılamaz.",
+      "inspect-failed": "Öğe incelenemedi",
+      "inspect-parent-failed": "Üst klasör incelenemedi",
+      "link-metadata-failed": "Bağlantı meta verileri korunamadı",
+      "merge-limit": "Birleştirme 16384 öğe sınırını aşıyor. Daha küçük klasörleri seçin.",
+      "metadata-failed": "Dosya meta verileri korunamadı",
+      "mkdir-failed": "Hedef klasör oluşturulamadı",
+      "open-failed": "Öğe açılamadı",
+      "read-failed": "Kaynak okunamadı",
+      "read-folder-failed": "Klasör okunamadı",
+      "readlink-failed": "Sembolik bağlantı okunamadı",
+      "remove-source-failed": "Kopyalanan kaynak kaldırılamadı",
+      "size-mismatch": "Kopyalanan dosya boyutu kaynakla eşleşmiyor.",
+      "source-changed": "Aktarım sırasında kaynak değişti.",
+      "source-folder-changed": "Kaynak klasör değişti.",
+      "special-file": "Özel dosyalar aktarılamaz.",
+      "symlink-failed": "Sembolik bağlantı kopyalanamadı",
+      "symlink-too-long": "Sembolik bağlantı çok uzun.",
+      "sync-failed": "Kopyalanan veriler senkronize edilemedi",
+      "tree-too-deep": "Klasör ağacı çok derin.",
+      "write-failed": "Hedef yazılamadı",
+      "write-stalled": "Hedef veri kabul etmeyi durdurdu.",
+      "xattr-read-failed": "Dosya özniteliği okunamadı",
+      "xattr-too-large": "Bir dosya özniteliği çok büyük.",
+      "xattr-write-failed": "Dosya öznitelikleri korunamadı",
+      "xattrs-changed": "Dosya öznitelikleri değiştirildi",
+      "xattrs-invalid": "Geçersiz dosya öznitelikleri.",
+      "xattrs-read-failed": "Dosya öznitelikleri okunamadı",
+      "xattrs-too-large": "Dosya öznitelikleri çok büyük."
+    },
+    "copy-undo": {
+      "cancelled": "Kopyalamanın geri alınması iptal edildi.",
+      "child-parent-mismatch": "Daha önceki bir çocuk farklı bir ebeveyne aittir.",
+      "crosses-mount": "Kopyalama geçmişi, bağlı bir alt ağacı geçemez.",
+      "earlier-unverified": "Daha önceki kopyalama sonuçları doğrulanamaz.",
+      "folder-changed": "Kopyalanan klasörün içeriği değişti.",
+      "in-use": "Başka bir kopya ters çevirme işlemi zaten bu geçmişi kullanıyor.",
+      "inspect-adjacent": "Ayrıca tutulan öğeler için bitişik .luciole-create-* klasörlerini de inceleyin.",
+      "inspect-copy": "Saklanan kopyayı inceleyin: {path}",
+      "inspect-copy-private": "Kopya geri döndü ancak özel klasörünü inceleyin: {path}",
+      "inspect-item-private": "Öğe geri döndü ancak özel klasörünü inceleyin: {path}",
+      "inspect-retained": "Tutulan öğeyi inceleyin: {path}",
+      "invalid-ancestor": "Geçersiz üst aktarım geçmişi.",
+      "invalid-child": "Geçersiz önceki alt kopya.",
+      "invalid-merge": "Geçersiz birleştirilmiş klasör geçmişi.",
+      "invalid-overlap": "Geçersiz çakışan kopyalama hedefi.",
+      "invalid-repeat": "Geçersiz tekrarlanan kopyalama hedefi.",
+      "invalid-restore": "Geçersiz tutulan öğe restorasyonu.",
+      "invalid-storage": "Geçersiz tutulan öğe depolama alanı.",
+      "item-changed": "Kopyalanan öğe veya içeriği değişti. Kopyalama geçmişi artık geçerli değil.",
+      "item-fallback": "Öğe",
+      "merge-new-entries": "Yeni kaynak girişleri birleştirilmiş bir klasörde kalır.",
+      "mixed-jobs": "Kopyalama geçmişi farklı işlere aittir.",
+      "name-occupied": "Hedef adı dolu: {name}.",
+      "non-native": "Kopyalama geçmişi yerel klasörler gerektirir.",
+      "not-attempted": "Kopyalamayı ters çevirme durdurulduktan sonra denenmedi.",
+      "parent-changed": "İçerdiği klasör değişti. Kopyalama geçmişi artık geçerli değil.",
+      "parent-not-rebuilt": "Tutulan ebeveyn tamamen yeniden oluşturulamadı.",
+      "planned-parent-changed": "Planlanan içerik klasörü değişti.",
+      "private-not-removed": "Özel klasör kaldırılamadı.",
+      "repeat-version-missing": "Tekrarlanan bir hedef kayıtlı sürümü içermiyor.",
+      "replaced-no-proof": "Değiştirilen bir ebeveynin tutulan klasör kanıtı yoktur.",
+      "retained-incomplete": "Eksik geri alma işleminden sonra kopya tutuldu.",
+      "retained-inspect-error": "Alıkonulan öğenin {path}: {error} itibarıyla incelenmesi gerekiyor",
+      "retained-recovery": "Tamamlanmamış bir geri alma, bu öğeyi kurtarma için alıkoydu.",
+      "retained-unverified": "Alıkonulan öğe doğrulanamadı.",
+      "special-file": "Kopyalama geçmişi özel dosyaları desteklemez.",
+      "stale": "Kopyalama geçmişi girişi eski.",
+      "tree-limit": "Kopyalama geçmişi ağaç sınırını aşıyor.",
+      "unconfirmed": "Kopyalamanın ters çevrilmesi onaylanamadı. Hedefi inceleyin."
+    },
+    "drop-menu": {
+      "cancel-shortcut": "Esc",
+      "copy": "Buraya Kopyala",
+      "extract": "Buraya Çıkar",
+      "link": "Bağlantıyı Burada Oluşturun",
+      "link-plural": "Burada Bağlantılar Oluşturun",
+      "move": "Buraya Taşı",
+      "move-new-folder": "Yeni Klasöre Taşı…",
+      "new-folder-name": "Yeni Klasör"
+    },
+    "error": {
+      "camera-target": "Dosyalar kameralara kopyalanamaz.",
+      "clipboard-files": "Pano değişti veya dosya verileri okunamadı.",
+      "clipboard-image": "Pano değişti veya resim verileri okunamadı.",
+      "create-folder": "Klasör oluşturulamadı.",
+      "destination-gone": "Hedef klasör artık mevcut değil.",
+      "device-source": "Telefonlardan ve kameralardan gelen dosyalar yalnızca yerel klasörlere kopyalanabilir veya taşınabilir.",
+      "phone-no-storage": "Önce telefonda bir depolama alanı açın.",
+      "phone-target": "Yalnızca bu bilgisayardaki veya aynı telefondaki dosyalar bir telefona kopyalanabilir.",
+      "prepare-destination": "Hedef hazırlanamadı.",
+      "request-extraction": "Çıkarma isteğinde bulunulamadı: {error}",
+      "trash-move-start": "Öğeler Çöp Kutusu’ndan taşınmaya başlatılamadı.",
+      "trash-source": "Öğeleri doğrudan Çöp Kutusu’ndan yerel bir klasöre taşıyın.",
+      "unsupported-location": "Dosya aktarımları, Çöp Kutusu dışında yerel, cihaz veya bağlı uzak konumların desteklenmesini gerektirir."
+    },
+    "history-tree": {
+      "cancelled": "Aktarım geçmişi yakalama iptal edildi.",
+      "limit-exceeded": "Birleşik aktarım geçmişi ağaç sınırını aşıyor.",
+      "overlap-changed": "Çakışan aktarım sonuçları iş sırasında değişti."
+    },
+    "merge": {
+      "cancelled": "Birleştirme iptal edildi. Tamamlanan çocuk transferleri uygulanmaya devam eder.",
+      "folders-only": "Yalnızca iki gerçek klasör birleştirilebilir.",
+      "limit": "Birleştirme 16384 öğeyi veya 256 klasör düzeyini aşıyor. Daha küçük klasörleri seçin.",
+      "new-entries": "Yeni kaynak girişleri kaldı; bu birleşmeye dahil olmadılar.",
+      "related-folders": "İlgili veya aynı klasörler birleştirilemez.",
+      "summary": "Birleştirme: {done} tamamlandı, {failed} başarısız/kısmen, {skipped} atlandı, {cancelled} iptal edildi."
+    },
+    "move-sequence": {
+      "cancelled": "Taşıma geçmişi doğrulaması iptal edildi.",
+      "no-ancestor-proof": "Daha önce taşınan bir klasörün ata geçmişi kanıtı yoktur.",
+      "tree-limit": "Ata geçmişini taşıma ağaç sınırını aşıyor."
+    },
+    "move-undo": {
+      "ancestor-no-history": "Bu ata değişimi, Taşıma geçmişini sağlayamaz.",
+      "cancelled": "Taşıma işlemini geri alma iptal edildi.",
+      "data-in-use": "Saklanan taşıma verileri kullanımda.",
+      "folder-changed": "Doğrulama sırasında taşınan klasör değişti.",
+      "future-parent-changed": "Sonraki taşıma işleminin üst klasörü değişti.",
+      "in-use": "Başka bir hareketin tersine çevrilmesi bu geçmişi kullanmaktır.",
+      "incoming-changed": "Gelen hareket değiştirme sırasında değişti. Her iki konumu da inceleyin.",
+      "inspect-retained": "Tutulan öğeyi inceleyin: {path}",
+      "invalid-name": "Geçersiz taşıma geçmişi adı.",
+      "invalid-native": "Geçersiz yerel hareket geçmişi.",
+      "item-changed": "Öğe, hareketin geri alınması sırasında değişti. Bildirilen yerleri inceleyin.",
+      "item-fallback": "Öğe",
+      "merge-in-use": "Saklanan birleştirme verileri kullanımda.",
+      "merge-mixed-jobs": "Birleştirme geçmişi farklı işlere aittir.",
+      "merge-name-occupied": "Birleştirilmiş bir kaynak klasörün dönüş adı dolu.",
+      "merge-unconfirmed": "Birleştirmenin geri alınması doğrulanamadı. Kaynağı ve bitişik tutulan klasörleri inceleyin.",
+      "mixed-ancestor": "Karma ata değiştirme geçmişi mevcut değil.",
+      "mixed-jobs": "Taşıma geçmişi farklı işlere aittir.",
+      "mixed-parent": "Karma ebeveyn değiştirme geçmişi kullanılamıyor.",
+      "name-occupied": "Dönüş adı dolu: {name}.",
+      "non-native": "Taşıma geçmişi, yerel içeren klasörler gerektirir.",
+      "not-attempted": "Hareketin tersine çevrilmesi durdurulduktan sonra denenmedi.",
+      "overlap-no-proof": "Çakışan taşınmış bir klasörün içerik kanıtı yoktur.",
+      "parent-changed": "İçeren bir klasör değişti. Taşıma geçmişi artık geçerli değil.",
+      "repeat-version-lost": "Tekrarlanan taşıma hedefi önceki sürümünü kaybetti.",
+      "retained-changed": "Tutulan gelen hamle değişti.",
+      "source-parent-changed": "Tutulan kaynak üst öğesi değişti.",
+      "stale": "Taşıma geçmişi girişi eski.",
+      "unavailable": "Taşıma geçmişi kullanılamıyor.",
+      "unconfirmed": "Hareketin tersine çevrilmesi doğrulanamadı. Bildirilen her iki konumu da inceleyin."
+    },
+    "pacing": {
+      "cancel-cleanup-failed": "İptal edilen aktarım aşamalandırma temizliği {path}'da başarısız oldu: {error}",
+      "clean-temp-folder": "Geçici klasör temizlenemedi",
+      "clean-temp-item": "Geçici öğe temizlenemedi",
+      "close-cleanup-failed": "Kapatma başarısız oldu ({close}); temizleme başarısız oldu ({cleanup})",
+      "close-failed": "Kapatma başarısız oldu: {error}",
+      "offset-limit": "Dosya ofseti aralık sınırını aşıyor.",
+      "private-changed": "Özel aktarım klasörü değişti.",
+      "private-crossed-fs": "Özel aktarım klasörü dosya sistemi sınırını aştı.",
+      "private-sub-changed": "Temizleme sırasında özel bir aktarım alt klasörü değiştirildi.",
+      "private-too-deep": "Özel aktarım klasörü çok derin.",
+      "remove-staging": "Hazırlama klasörü kaldırılamadı",
+      "sync-failed": "Kopyalanan dosya senkronize edilemedi: {error}",
+      "write-failed": "Hedefe veri yazılamadı: {error}"
+    },
+    "provider": {
+      "admin-unidentifiable": "Yönetici sağlayıcı bu klasörü tanımlayamıyor.",
+      "cancelled": "Aktarım iptal edildi.",
+      "cleanup-too-deep": "Aşama temizleme derinliği aşıldı.",
+      "conflict-unavailable": "Seçilen çakışma eylemi kullanılamıyor.",
+      "contents-changed": "Aktarım sırasında klasör içeriği değişti.",
+      "copy-incomplete": "Sağlayıcı tam bir kopya bildirmedi.",
+      "depth-limit": "Aktarım klasörü derinlik sınırına ulaşıldı.",
+      "destination-changed": "İndirme sırasında hedef klasör değişti.",
+      "destination-contains-source": "Hedef klasör seçilen bir kaynağı içerir.",
+      "destination-publish-changed": "Hedef klasör yayın sırasında değişti.",
+      "device-publication-uncertain": "Cihaz hedefi eksik olabilir. Yeniden denemeden önce {path}'yi inceleyin.",
+      "device-source": "Telefonlardan ve kameralardan gelen dosyalar yalnızca yerel klasörlere kopyalanabilir veya taşınabilir.",
+      "device-source-protected": "Bu cihaz öğesi orijinal konumundan kaldırılamaz.",
+      "device-symlink": "Sembolik bağlantılar bir MTP cihazına aktarılamaz.",
+      "empty-folder-remains": "{path} konumunda boş bir klasör kalıyor",
+      "entry-limit": "Transfer giriş sınırına ulaşıldı.",
+      "failed": "Sağlayıcı işlemi başarısız oldu.",
+      "folder-entry-limit": "Klasör aktarım giriş sınırını aşıyor.",
+      "into-itself": "Bir klasör kendi içine yerleştirilemez.",
+      "invalid-name": "Geçersiz sağlayıcı dosya adı.",
+      "item-changed": "Aktarım sırasında bir öğe değiştirildi.",
+      "job-title": "Aktarım",
+      "leftovers-remain": "Önceki veya geçici öğeler {path}'de kalır",
+      "merge-source-remains": "Bazı öğeler kopyalandı; orijinal birleştirme kaynağı kalır.",
+      "name-not-smb": "Bu ad bir SMB paylaşımında temsil edilemez. Orijinal adı korundu.",
+      "name-not-utf8": "Bu hedef UTF-8 dosya adlarını gerektirir. Orijinal adı korundu.",
+      "no-free-name": "Kullanılmayan hedef dosya adı bulunamadı.",
+      "not-folder": "Hedef bir klasör değil.",
+      "partial-contents": "Bazı klasör içerikleri aktarılamadı.",
+      "previous-changed": "Önceki hedef yayın sırasında değişti.",
+      "previous-remains": "Önceki varış noktası {path}'de kalıyor",
+      "publish-failed": "İndirilen öğe yayınlanamadı",
+      "publish-previous-remains": "Yayınlama başarısız oldu; önceki hedef {path}'de kalıyor",
+      "read-only": "Hedef salt okunurdur.",
+      "replacement-remains": "Değiştirme verileri {path}'de inceleme için kalır",
+      "root-source": "Bir dosya sistemi kökü aktarılamaz.",
+      "size-limit": "Aktarım, klasör derinliğini veya giriş sınırını aşıyor.",
+      "special-file": "Özel dosyalar aktarılamaz.",
+      "staging-changed": "İndirme hazırlama klasörü değişti.",
+      "staging-cleanup-failed": "İndirme hazırlama temizliği tamamlanamadı. İncele {path}",
+      "staging-remains": "Aşama verileri {path}'de kalıyor",
+      "symlink-failed": "Sembolik bağlantı oluşturulamadı",
+      "symlink-namespace": "Sembolik bağlantılar aynı yerel veya SFTP sunucusu ad alanını gerektirir.",
+      "too-many-sources": "Çok fazla aktarım kaynağı var.",
+      "unsupported-location": "Bu aktarım, yerel, cihaz veya bağlı uzak konumların desteklenmesini gerektirir."
+    },
+    "provider-item": {
+      "cancelled": "İşlem iptal edildi.",
+      "changed": "Öğe değişti. Bu eylemi yeniden açın.",
+      "contains-mount": "Bağlama noktası içeren bir klasör kalıcı olarak silinemez.",
+      "cycle": "Klasör bir dosya sistemi döngüsü içerir.",
+      "delete-denied": "Sağlayıcı bu öğenin silinmesine izin vermiyor.",
+      "invalid-name": "Sağlayıcı geçersiz bir dosya adı döndürdü.",
+      "not-folder": "Hedef bir klasör değil.",
+      "replaced": "Öğe taşındı veya değiştirildi. Bu eylemi yeniden açın.",
+      "root-rename": "Dosya sistemi kökü yeniden adlandırılamaz.",
+      "temp-remains": "Geçici veriler {path} seviyesinde kalıyor",
+      "temp-unidentified": "Geçici dosya tanımlanamadı.",
+      "unidentifiable": "Sağlayıcı bu öğeyi güvenli bir şekilde tanımlayamıyor."
+    },
+    "remote-proof": {
+      "cancelled": "Uzaktan kopyalama geçmişi iptal edildi.",
+      "content-limit": "Uzaktan kopyalama geçmişi içerik koruma sınırını aşıyor.",
+      "contents-changed": "Uzak kopya içeriği değişti. Tarih artık geçerli değil.",
+      "file-changed": "Uzak dosya kontrol edilirken değişti.",
+      "file-grew": "Uzak dosya kontrol edilirken büyüdü.",
+      "metadata-changed": "Uzak kopya veya meta verileri değişti.",
+      "special-file": "Uzaktan kopyalama geçmişi özel dosyaları desteklemez.",
+      "symlink-unverifiable": "Sağlayıcı sembolik bağlantı içeriğini doğrulayamıyor.",
+      "tree-limit": "Uzaktan kopyalama geçmişi ağaç sınırını aşıyor.",
+      "unknown-entries": "Bilinmeyen girişler uzak geçmiş deposunda kalır.",
+      "unrecorded-entries": "Uzak klasör kaydedilmemiş girişler içeriyor."
+    },
+    "remote-undo": {
+      "binding-unconfirmed": "Geçmiş klasörü bağlama oluşturma işlemi onaylanmadı.",
+      "binding-unrecorded": "Geçmiş klasörü bağlaması kaydedilmemiş verileri içerir.",
+      "child-changed": "Kopyalanan alt öğe, birleştirme hazırlığından bu yana değişti.",
+      "child-outside-merge": "Kopyalanan alt öğe, Taşıma birleştirme kaynağının dışında.",
+      "in-use": "Başka bir uzaktan tersine çevirme bu geçmişi kullanıyor.",
+      "inspect-anchor": "{path} ve {anchor}'yi inceleyin",
+      "inspect-binding": "{original}, {target} ve {anchor}'yi, klasör bağlama {binding} ile inceleyin",
+      "inspect-history": "Uzak geçmişi {path}'da inceleyin",
+      "inspect-history-binding": "Uzak geçmişi {path} ve {binding}'de inceleyin",
+      "inspect-paths": "{original}, {target} ve {anchor}'yi inceleyin",
+      "local-incomplete": "Yerel kopyalama geçmişi eksik.",
+      "local-parent-changed": "Klasör içeren yerel kopyalama geçmişi değişti.",
+      "local-unknown-entries": "Yerel kopyalama geçmişi bilinmeyen girişler içeriyor.",
+      "local-unverified-kept": "Doğrulanmamış yerel tarih verileri korundu.",
+      "marker-changed": "Uzak geçmiş işaretçisi değişti.",
+      "marker-incomplete": "Uzak geçmiş işaretçisi yazma işlemi tamamlanmadı.",
+      "merge-differs": "Kopyalanan içerikler, tutulan birleştirme kaynağından farklıdır.",
+      "merge-no-original": "Birleştirme geçmişini taşıma, orijinal bir klasör gerektirir.",
+      "merge-not-retained": "Orijinal birleştirme kaynağı korunamaz.",
+      "merge-parent-changed": "Klasörü içeren birleştirme hedefi değişti.",
+      "merge-paths-overlap": "Taşıma birleştirmesi, bir sunucu ad alanında bağımsız yollar gerektirir.",
+      "merge-proof-missing": "Birleştirme kaynağını taşı kanıtı kullanılamıyor.",
+      "merge-source-missing": "Taşıma birleştirme işleminin orijinal kaynağı kullanılamıyor.",
+      "move-in-use": "Başka bir uzaktan tersine çevirme, bu Taşıma geçmişini kullanmaktır.",
+      "move-namespace": "Taşıma geçmişi, bir yerel veya SFTP ad alanı gerektirir.",
+      "move-not-attempted": "Uzaktan Hareketi tersine çevirme durdurulduktan sonra denenmedi.",
+      "move-overlap-effects": "Çakışan uzaktan Taşıma efektleri geçmişi sağlayamaz.",
+      "move-proof-incomplete": "Uzaktan Taşıma kanıtı tamamlanmadı.",
+      "move-proof-missing": "Özgün taşıma doğrulaması kullanılamıyor.",
+      "move-self-overlap": "Uzak bir Hareket kendisiyle örtüşüyor.",
+      "move-stale": "Uzaktan Taşıma geçmişi eski.",
+      "moved-parent-changed": "Taşınan bir öğenin orijinal içeren klasörü değişti.",
+      "name-occupied": "Uzak hedef adı dolu: {path}",
+      "no-parent": "Uzaktan kopyalama geçmişi, içeren bir klasör gerektirir.",
+      "no-private-storage": "Sağlayıcı özel kopya geçmişi deposu oluşturamaz.",
+      "not-attempted": "Uzaktan geri alma durdurulduktan sonra denenmedi.",
+      "overwritten-lost": "Üzerine yazılan hedef korunmadı.",
+      "parent-changed": "Klasör içeren uzak bir kopya değişti.",
+      "publish-failed": "Kopyalama geçmişi, tutulan verilerini yayınlayamadı.",
+      "publish-wrong-name": "Beklenmeyen bir adla yayınlanan kopya geçmişi.",
+      "restored-changed": "Geri yüklenen sağlayıcı verileri değişti.",
+      "retained-differs": "Saklanan kopya içerikleri, yakalanan sağlayıcı verilerinden farklıdır.",
+      "retained-incomplete": "Eksik uzaktan geri alma, inceleme için saklanan veriler.",
+      "selection-no-history": "Uzaktan kopya seçimi geçmişi sağlayamaz.",
+      "source-differs": "Taşınan kaynak, aşamalı verilerden farklıdır.",
+      "stale": "Uzaktan kopyalama geçmişi eski.",
+      "storage-changed": "Uzak geçmiş depolama alanı değişti.",
+      "storage-unconfirmed": "Uzak geçmiş depolama alanı oluşturma işlemi onaylanmadı.",
+      "unbounded-parent": "Uzaktan kopyalama geçmişi, sınırlı içeren klasörler gerektirir.",
+      "unknown-entries": "Uzak geçmiş, bilinmeyen girişler içeriyor.",
+      "unrecorded-kept": "Kaydedilmemiş uzak geçmiş verileri korundu.",
+      "unverified-remains": "Doğrulanmamış veriler uzak geçmiş deposunda kalır."
+    },
+    "result": {
+      "copied": "Kopyalandı",
+      "deleted": "Silindi",
+      "invalid-location": "[geçersiz konum]",
+      "linked": "Bağlantılı",
+      "moved": "Taşındı",
+      "partial": "Kısmi",
+      "retry-available": "(yeniden deneme mevcut)",
+      "title": "Aktarım Sonuçları",
+      "truncated": "Rapor kısaltıldı."
+    },
+    "service": {
+      "ancestry-too-deep": "Klasör kökeni çok derin.",
+      "cancelled": "Aktarım iptal edildi.",
+      "copy-non-native": "Kopyalama geçmişi yerel bir hedef gerektirir.",
+      "history-name-inexact": "Geçmiş, tam bir hedef öğe adı gerektirir.",
+      "history-name-occupied": "Geçmiş hedef adı dolu: {path}",
+      "inspect-retained": "Tutulan öğeyi inceleyin: {path}",
+      "item-retained": "İnceleme için tutulan öğe: {path}",
+      "merge-non-native": "Birleştirme kapsayıcı geçmişi, yerel bir kaynak üst öğesi gerektirir.",
+      "move-history-missing": "Taşıma geçmişi kullanılamıyor.",
+      "move-non-native": "Taşıma geçmişi yerel bir hedef gerektirir.",
+      "previous-retained": "Önceki varış noktası inceleme için tutuldu: {path}",
+      "remote-destination": "Uzak klasörlere aktarımlar henüz desteklenmiyor.",
+      "remote-source": "Uzak konumlardan aktarımlar henüz desteklenmemektedir.",
+      "root-source": "Dosya sistemi kökü aktarılamaz.",
+      "undo-incomplete": "Bu tamamlanmamış işlem için geri alma işlemi kullanılamaz.",
+      "undo-incomplete-move": "Bu tamamlanmamış taşıma için geri alma işlemi kullanılamaz."
+    },
+    "staging": {
+      "cancel-sources-kept": "Kopya tamamlandı; iptal, kaynak öğelerini yerinde bıraktı.",
+      "cancelled": "Aktarım iptal edildi.",
+      "cancelled-partial": "Aktarım iptal edildi. Tamamlanan çocuk transferleri uygulanmaya devam eder.",
+      "cleanup-incomplete": "Hedef oluşturuldu ancak aktarım temizliği tamamlanmadı: {error}",
+      "destination-changed": "Hedef klasör değişti.",
+      "destination-changed-retry": "Hedef klasör değişti. Yeni bir aktarım başlatın.",
+      "destination-replaced": "Hedef klasör taşındı veya değiştirildi. Yeni bir aktarım başlatın.",
+      "exchange-failed": "Taşınan öğe değiştirilemedi",
+      "inspect-exchanged": "Değiştirilen öğelerin hem hedefini hem de orijinal kaynak adını inceleyin.",
+      "inspect-failed": "Hedef incelenemedi",
+      "into-itself": "Bir klasör kendi içine yerleştirilemez.",
+      "leftovers-remain": "Önceki veya geçici öğeler hedefteki {name} konumunda kalır.",
+      "move-failed": "Öğe taşınamadı",
+      "not-attempted": "Denenmedi.",
+      "numbered-too-long": "Numaralandırılmış dosya adı çok uzun olacaktır.",
+      "parent-replaced": "Kaynak üst öğe taşındı veya değiştirildi.",
+      "place-failed": "Öğe hedefe yerleştirilemedi",
+      "prepare-failed": "Hedef hazırlanamadı",
+      "previous-retained": "Önceki hedef değişti ve {name}'de tutuldu",
+      "rclone-copy-only": "Rclone bağlamasına yalnızca normal dosya ve klasörler kopyalanabilir. Orijinalleri çıkarmadan önce Kopyala'yı kullanın ve yüklemeyi doğrulayın.",
+      "rclone-partial": "{error} Eksik dosyalar için {path}'yi kontrol edin.",
+      "rclone-replace": "Bu rclone bağlaması mevcut öğeleri güvenli bir şekilde değiştiremez. Her İkisini de Koru veya Atla'yı seçin.",
+      "remove-merged-failed": "Boş birleştirilmiş kaynak klasör kaldırılamadı",
+      "remove-staging-failed": "Birleştirmeden önce aşamalandırma kaldırılamadı: {name}",
+      "replace-removes-source": "Değiştirme, aktarım kaynağını kaldıracaktır.",
+      "replace-unsupported": "Bu dosya sistemi mevcut öğeleri güvenli bir şekilde değiştiremez. Her İkisini de Koru veya Atla'yı seçin.",
+      "source-changed": "Kaynak klasör değişti.",
+      "source-replaced": "Kaynak klasör taşındı veya değiştirildi.",
+      "special-file": "Özel dosyalar aktarılamaz.",
+      "symlink-failed": "Sembolik bağlantı oluşturulamadı",
+      "xattrs-unsupported": "Hedef bazı genişletilmiş özellikleri desteklemiyor."
+    },
+    "toast": {
+      "copied": "{count} öğe kopyalandı",
+      "copied-plural": "{count} öğe kopyalandı",
+      "extraction-requested": "Kaynak uygulamada çıkarma talep edildi.",
+      "linked": "{count} öğe bağlantılı",
+      "linked-plural": "{count} bağlantılı öğeler",
+      "moved": "{count} öğe taşındı",
+      "moved-plural": "{count} öğe taşındı",
+      "redone": "{count} öğe yeniden düzenlendi.",
+      "redone-plural": "{count} öğe yeniden düzenlendi.",
+      "undone": "{count} öğe geri alındı.",
+      "undone-plural": "{count} öğe geri alındı."
+    }
+  },
+  "trash": {
+    "busy": {
+      "deletion": "Bir silme işlemi daha tamamlanmak üzere.",
+      "operation": "Başka bir dosya işlemi hâlâ bitiyor.",
+      "trash": "Bir Çöp Kutusu operasyonu daha tamamlanmak üzere."
+    },
+    "confirm": {
+      "delete": "Sil",
+      "message-many": "Bu öğeler kalıcı olarak silinecek. Bu geri alınamaz.",
+      "message-one": "Bu öğe kalıcı olarak silinecek. Bu geri alınamaz.",
+      "title-items": "{count} öğesi silinsin mi?",
+      "title-items-plural": "{count} öğe silinsin mi?",
+      "title-named": "“{name}” silinsin mi?",
+      "unavailable-many": "Bu öğeler için çöp kutusu mevcut değil. Bunlar kalıcı olarak silinsin mi? Bu geri alınamaz.",
+      "unavailable-one": "Bu öğe için çöp kutusu mevcut değil. Kalıcı olarak silinsin mi? Bu geri alınamaz."
+    },
+    "count": {
+      "cancelled": "{count} iptal edildi",
+      "failed": "{count} başarısız oldu",
+      "skipped": "{count} atlandı",
+      "unconfirmed": "{count} doğrulanamadı"
+    },
+    "delete": {
+      "automount-unverified": "Silinmekte olan klasör için otomatik bağlama sınırları doğrulanamadı.",
+      "configured-automount": "{path}'de yapılandırılmış otomatik bağlamayı içeren bir klasör kalıcı olarak silinemiyor.",
+      "contains-automount": "Otomatik bağlama içeren bir klasör silinemez.",
+      "contains-mount": "Bağlama noktası içeren bir klasör kalıcı olarak silinemez.",
+      "invalid-selection": "Desteklenen bir klasörden farklı öğeleri seçin.",
+      "item-changed": "Öğe onaylandıktan sonra değiştirildi. Tekrar seçin.",
+      "item-changed-prepared": "Onay hazırlandıktan sonra öğe değiştirildi. Silmeden önce tekrar seçin.",
+      "item-failed": "Öğe silinemedi",
+      "selection-changed": "Seçilen öğe değişti. Silmeden önce tekrar seçin.",
+      "unconfirmed": "Silme işlemi onaylanamadı."
+    },
+    "empty": {
+      "already-empty": "Çöp Kutusu zaten boş.",
+      "confirm": "Çöp Kutusunu Boşalt",
+      "message": "{count} öğe ve içerikleri kalıcı olarak silinsin mi? Bu geri alınamaz.",
+      "message-plural": "{count} öğe ve içerikleri kalıcı olarak silinsin mi? Bu geri alınamaz.",
+      "title": "Çöp Kutusunu Boşaltmak mı?"
+    },
+    "error": {
+      "delete-failed": "Seçilen öğeler silinemedi: {error}",
+      "delete-start-failed": "Seçimi silme işlemi başlatılamadı.",
+      "empty-failed": "Çöp Kutusu boşaltılamadı: {error}",
+      "move-failed": "Çöp Kutusu’na taşınamadı: {error}",
+      "not-trashable": "Bu seçim şu anda Çöp Kutusu’na taşınamıyor.",
+      "prepare-failed": "Silme işlemi hazırlanamadı: {error}",
+      "read-failed": "Çöp Kutusu okunamadı: {error}",
+      "restore-failed": "Çöp Kutusu’ndan geri yüklenemedi: {error}",
+      "restore-start-failed": "Seçimi geri yükleme başlatılamadı."
+    },
+    "history": {
+      "item-changed": "Bir öğe veya klasörü değişti. Bu eylem artık geri alınamaz veya yeniden yapılamaz.",
+      "item-missing": "Öğe Çöp Kutusu'nda bulunamadı.",
+      "name-taken": "“{name}” orijinal klasörde zaten mevcut. Taşıyın veya yeniden adlandırın, ardından tekrar deneyin."
+    },
+    "listing": {
+      "incomplete": "Çöp Kutusu'nu okumayı bitiremedim.",
+      "invalid-item": "Çöp Kutusu hizmeti geçersiz bir öğe döndürdü.",
+      "item-unreadable": "Öğe okunamadı.",
+      "outside-trash": "Çöp Kutusu hizmeti, Çöp Kutusunun dışında bir öğeyi iade etti.",
+      "unidentifiable": "Çöp servisi bu öğeleri güvenli bir şekilde tanımlayamıyor.",
+      "unreadable": "Çöp Kutusu okunamadı."
+    },
+    "move": {
+      "failed": "Öğe Çöp Kutusu’na taşınamadı.",
+      "invalid-selection": "Çöp Kutusu seçimi geçersiz veya tekrarlanan bir öğe içeriyor.",
+      "item-replaced": "Öğe değiştirildi veya taşındı. Tekrar seçin.",
+      "non-native": "Çöp Kutusu, beklenen içerik klasörlerindeki yerel öğeleri gerektirir.",
+      "overlapping-items": "Çöp Kutusu seçimi çakışan öğeler içeriyor.",
+      "parent-changed": "İçerdiği klasör değişti. Öğeleri tekrar seçin.",
+      "record-remains": "Öğe geri yüklendi ancak Çöp Kutusu kaydı kaldırılamadı.",
+      "remote-unsupported": "Uzak öğelerin Çöp Kutusu’na taşınması henüz desteklenmiyor."
+    },
+    "receipt": {
+      "item": "Öğe"
+    },
+    "restore": {
+      "destination-changed": "Hedef klasör değişti. Öğe Çöp Kutusu'nda kaldı.",
+      "destination-unavailable": "Hedef klasör kullanılamıyor.",
+      "item": "Öğe",
+      "item-changed": "Seçilen öğe değişti. Çöp Kutusu’na bırakıldı.",
+      "move-unconfirmed": "Hareket onaylanamadı.",
+      "name-too-long": "Yeniden adlandırılan dosya adı çok uzun olacaktır.",
+      "no-destination-name": "Öğenin kullanılabilir bir hedef adı yok.",
+      "no-folder-replace": "Klasör değiştirme kullanılamıyor. İkisini de koruyun veya öğeyi atlayın.",
+      "no-original": "Bu öğenin kullanılabilir orijinal konumu yok.",
+      "original-unavailable": "Orijinal klasör kullanılamıyor.",
+      "repeated-item": "Geri yükleme seçimi tekrarlanan bir öğe içeriyor.",
+      "too-many-collisions": "Çok fazla isim çakışması var. Öğe Çöp Kutusu'nda kaldı.",
+      "unconfirmed": "Geri yükleme onaylanamadı."
+    },
+    "size": {
+      "at-least": "Boyut: en az {size}",
+      "calculating": "Boyut: hesaplanıyor…",
+      "unavailable": "Boyut mevcut değil",
+      "value": "Boyut: {size}"
+    },
+    "status": {
+      "preparing-deletion": "Silme işlemine hazırlanılıyor…",
+      "reading": "Çöp Okunuyor…"
+    },
+    "toast": {
+      "deleted": "{count} öğe kalıcı olarak silindi",
+      "deleted-plural": "{count} öğe kalıcı olarak silindi",
+      "move-cancelled": "Çöp Kutusu’na taşıma işlemi iptal edildi.",
+      "moved-out": "{count} öğe Çöp Kutusu’ndan taşındı",
+      "moved-out-plural": "{count} öğe Çöp Kutusu’ndan taşındı",
+      "restore-cancelled": "Çöp Kutusu’ndan geri yükleme iptal edildi.",
+      "restored": "{count} öğe geri yüklendi",
+      "restored-plural": "{count} öğe geri yüklendi",
+      "trashed": "{count} öğe Çöp Kutusu’na taşındı",
+      "trashed-plural": "{count} öğe Çöp Kutusu’na taşındı"
+    }
+  },
+  "view": {
+    "column": {
+      "group-audio": "Ses",
+      "group-image": "Görsel",
+      "group-video": "Video",
+      "resize-tooltip": "Sütunu yeniden boyutlandırın; Sol/Sağ ayarlar, Ana sayfa sıfırlanır"
+    },
+    "error": {
+      "clipboard-limit": "Seçilen yollar pano metin sınırını aşıyor.",
+      "copy-failed": "Dosya seçimi panoya kopyalanamadı.",
+      "open-failed": "Dosya açılamadı: {error}"
+    },
+    "group": {
+      "future": "Gelecek",
+      "last-month": "Geçen ay",
+      "last-week": "Geçen Hafta",
+      "older": "daha yaşlı",
+      "pending": "Meta Veri Yükleme",
+      "this-month": "Bu Ayın Başlarında",
+      "this-week": "Bu Haftanın Başlarında",
+      "today": "Bugün",
+      "unknown-date": "Bilinmeyen Tarih",
+      "yesterday": "Dün"
+    },
+    "menu": {
+      "new-folder": "Yeni Klasör…",
+      "parent-folder": "Ana klasör",
+      "selection-changed": "Seçim değişti. Menüyü tekrar açın.",
+      "this-folder": "Bu klasör"
+    },
+    "mode": {
+      "column": "Sütun görünümü",
+      "grid": "Izgara görünümü",
+      "list": "Liste görünümü"
+    },
+    "month": {
+      "apr": "Nisan",
+      "aug": "Ağustos",
+      "dec": "Aralık",
+      "feb": "Şubat",
+      "jan": "Ocak",
+      "jul": "Temmuz",
+      "jun": "Haziran",
+      "mar": "Mart",
+      "may": "Mayıs",
+      "nov": "Kasım",
+      "oct": "Ekim",
+      "sep": "Eylül"
+    },
+    "options": {
+      "tooltip": "Seçenekleri görüntüle: {field}, {direction}"
+    },
+    "pane": {
+      "close": "Bölmeyi kapat"
+    },
+    "placeholder": {
+      "device-locked": "Cihaz kilitlendi veya aktarım devre dışı bırakıldı",
+      "empty-folder": "Bu klasör boş",
+      "finding-network": "Ağ konumları bulunuyor…",
+      "loading": "Yükleniyor…",
+      "no-network": "Ağ konumu bulunamadı"
+    },
+    "select-pattern": {
+      "confirm": "Seç",
+      "field": "Desen",
+      "hint": "Herhangi bir metin için * ve ? bir karakter için. Büyük/küçük harf göz ardı edilerek görünür adlarla eşleşir.",
+      "progress": "Seçiliyor…",
+      "title": "Desene Göre Seç"
+    },
+    "sort": {
+      "a-to-z": "A'dan Z'ye",
+      "folders-first": "Önce klasörler",
+      "hidden-last": "Sonuncusu gizli",
+      "largest-first": "ilk önce en büyüğü",
+      "newest-first": "önce en yeni",
+      "oldest-first": "önce en eski",
+      "smallest-first": "önce en küçük",
+      "title": "Dosyaları sırala",
+      "z-to-a": "Z'den A'ya"
+    },
+    "time": {
+      "am": "{time} ÖÖ",
+      "days-ago": "{count} gün önce",
+      "days-ago-plural": "{count} gün önce",
+      "hours-ago": "{count} saat önce",
+      "hours-ago-plural": "{count} saat önce",
+      "just-now": "Az önce",
+      "minutes-ago": "{count} dakika önce",
+      "minutes-ago-plural": "{count} dakika önce",
+      "month-day": "{month} {day}",
+      "month-day-time": "{month} {day}, {time}",
+      "month-day-year": "{month} {day}, {year}",
+      "months-ago": "{count} ay önce",
+      "months-ago-plural": "{count} ay önce",
+      "pm": "{time} ÖS",
+      "today": "Bugün, {time}",
+      "today-only": "Bugün",
+      "weeks-ago": "{count} hafta önce",
+      "weeks-ago-plural": "{count} hafta önce",
+      "years-ago": "{count} yıl önce",
+      "years-ago-plural": "{count} yıl önce",
+      "yesterday": "Dün, {time}",
+      "yesterday-only": "Dün"
+    }
+  }
+}
